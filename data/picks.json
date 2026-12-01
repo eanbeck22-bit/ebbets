@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-30",
-  "updated": "2026-11-30T11:00:00-08:00",
-  "headline": "Monday: Panthers @ Buccaneers on Monday Night Football, a 7-game NBA night, and college hoops.",
+  "date": "2026-12-01",
+  "updated": "2026-12-01T10:50:00-08:00",
+  "headline": "Tuesday: a 10-game NBA night and a loaded college slate (Duke @ Florida, Texas @ Louisville, Arkansas @ UNC). No NFL.",
   "record": {
-    "label": "Last board (Sat 11/28)",
-    "wins": 11, "losses": 11, "pushes": 0, "pending": 1,
-    "units": -0.86,
-    "note": "Arizona crushed Arizona State 42-21 (counted twice), and Clemson, Wake Forest, Oklahoma, the Magic, Northern Arizona, Louisiana +7.5, LMU-UCSD Over, and the Rider-Army and Cal-Minnesota Unders all hit. Misses: Washington upset Oregon 33-27 (counted twice), the Rockets blew out the 76ers by 38 (counted twice), Auburn upset Alabama, USC routed UCLA (Over), the Bucks scored 119, and Troy, Southern Illinois, LMU and North Texas lost. UNC-NC State couldn't be confirmed. The board is down about 4.2 units since Oct 2. (Separately, your Sunday winner sheet went 10-for-10, including the Raiders and 49ers upsets.)"
+    "label": "Last board (Mon 11/30)",
+    "wins": 7, "losses": 12, "pushes": 0, "pending": 2,
+    "units": -3.52,
+    "note": "Worst night in weeks. Even picks with three sources agreeing lost: the Panthers routed the Bucs 38-20 (Bucs -2.5 lost twice, Under lost), the Rockets won by only 5 (-7.5 lost twice), the Celtics crushed Dallas by 24 (Mavs +3.5 lost twice), and Thunder-Nets finished at 210 (Over lost twice). Wins: Washington State +10.5 (lost by 4, counted twice), Bucky Irving's touchdown and 144 rushing yards, Pistons-Nuggets Under, Coby White (32 points), and Houston Christian -13.5. Montana State and Sabonis couldn't be confirmed. The board is down about 7.7 units since Oct 2."
   },
   "notes": [
+    "Yesterday showed that even picks where three sources agree can all lose on the same night. Stakes today are kept at 0.5u or less.",
     "Picks labeled 'Extra pick' come from only one source. They're quarter units; bet them small or skip them.",
     "No bet is a lock. 'Confidence' runs 1–5, and nothing on this board is above a 3.",
-    "Odds move. Skip any pick whose price is past the 'playable to' number in its reasoning.",
     "Bet only what you can afford to lose. Help: 1-800-GAMBLER."
   ],
   "sections": [
@@ -19,77 +19,291 @@
       "id": "best",
       "label": "Best of the Day",
       "icon": "★",
-      "slate": "Saturday this tab went 1-2. Today: three picks where three sources agree, and two where two agree.",
+      "slate": "Monday this tab went 1-4. Today: two picks where two sources agree and none disagree.",
       "straight": [
         {
-          "pick": "Tampa Bay Buccaneers -2.5",
-          "market": "Spread",
-          "odds": -124,
-          "units": 0.75,
+          "pick": "Hawks vs Heat OVER 234.5",
+          "market": "Game total",
+          "odds": -106,
+          "units": 0.5,
           "confidence": 3,
-          "event": "NFL · Panthers @ Buccaneers (MNF)",
-          "time": "5:15 PM PT",
-          "reasoning": "Covers, Sportsbook Review and Yahoo all take Tampa Bay. The Bucs won the first meeting 43-13 with 258 rushing yards, they run the ball more than any team in the league, and Carolina ranks 26th against the run, 30th on third down, and last in the red zone. Carolina is also missing both starting tackles and several linebackers. Some books have -3; -2.5 is better. Playable to -3.",
+          "event": "NBA · Hawks @ Heat",
+          "time": "4:30 PM PT",
+          "reasoning": "OutKick and BettingPros both take the Over. Atlanta plays the fastest pace in the league and Miami the third-fastest, Miami scores the most points in the NBA (119.3) but ranks 25th defensively, and their first meeting totaled 246. Books range from 234.5 to 236.5; take the lowest number you can find. Skip above 236.5. Giannis is questionable for Miami.",
           "sources": [
-            {"title": "Covers MNF", "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-prediction-picks-nov-30-2026"},
-            {"title": "SBR MNF", "url": "https://www.sportsbookreview.com/picks/nfl/panthers-vs-buccaneers-prediction-odds-picks-week-12-2026/"},
-            {"title": "Yahoo MNF", "url": "https://sports.yahoo.com/nfl/betting/article/panthers-bucs-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-175549432.html"}
+            {"title": "OutKick NBA best bets", "url": "https://www.foxnews.com/outkick-betting/nba-best-bets-tuesday-dec-1-hawks-vs-heat-knicks-vs-bulls-best-player-props"},
+            {"title": "BettingPros NBA picks", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-1/tyler_kolek_knicks_2-1/"}
           ]
         },
         {
-          "pick": "Houston Rockets -7.5",
-          "market": "Spread",
+          "pick": "Arkansas moneyline",
+          "market": "Moneyline",
           "odds": -105,
           "units": 0.5,
           "confidence": 3,
-          "event": "NBA · Lakers @ Rockets",
+          "event": "NCAAB · Arkansas @ North Carolina",
           "time": "4:30 PM PT",
-          "reasoning": "BettingPros, TheLines and Sports Mole all take Houston. The Lakers played in Memphis last night, and Houston is 10-1 at home, has won three straight, and just beat the 76ers by 38. Some books have -6.5; take it if you can. Playable to -7.5; skip at -8.",
+          "reasoning": "Dimers' model gives Arkansas a 57.1% chance to win, and a second column takes Arkansas +1.5. UNC struggles to score in the half court, and Arkansas is very good in transition. If you'd rather have the points, Arkansas +1.5 works too. Playable to -115.",
           "sources": [
-            {"title": "BettingPros NBA picks", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-monday-11-30/"},
-            {"title": "TheLines NBA picks", "url": "https://www.thelines.com/nba/player-props/expert-nba-picks-player-props-best-nba-bets-today-nov-30/"}
+            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-01-2026-ac"},
+            {"title": "Tuesday CBB picks column", "url": "https://www.jammin999fm.com/2026/12/01/college-basketball-picks-for-tuesday-dec-1-duke-vs-florida-texas-vs-louisville-arkansas-vs-unc-more/"}
           ]
-        },
+        }
+      ],
+      "parlay": [],
+      "props": []
+    },
+    {
+      "id": "basketball",
+      "label": "NBA",
+      "icon": "🏀",
+      "slate": "10 games (PT): Grizzlies @ 76ers and Pacers @ Cavs 4:00, Hawks @ Heat 4:30, Knicks @ Bulls 5:00, Raptors @ Rockets 5:30, Clippers @ Suns 6:00, Jazz @ Warriors 7:00, Wolves @ Blazers 8:00. Sources split on the Knicks-Bulls and Wolves-Blazers totals, so those are skipped.",
+      "straight": [
         {
-          "pick": "Dallas Mavericks +3.5",
-          "market": "Spread",
-          "odds": -115,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "NBA · Celtics @ Mavericks",
-          "time": "5:00 PM PT",
-          "reasoning": "Pickswise, Sports Mole and TheLines all back Dallas (TheLines takes them to win outright). The Mavs have won five straight and are 7-2 at home, Kyrie Irving is off the injury report, and Boston is on the second night of a back-to-back, where it's 1-4 against the spread this season. Playable to +2.5.",
-          "sources": [
-            {"title": "Pickswise NBA best bets", "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-november-30-picks-predictions/"},
-            {"title": "TheLines NBA picks", "url": "https://www.thelines.com/nba/player-props/expert-nba-picks-player-props-best-nba-bets-today-nov-30/"}
-          ]
-        },
-        {
-          "pick": "Thunder vs Nets OVER 224.5",
+          "pick": "Hawks vs Heat OVER 234.5",
           "market": "Game total",
-          "odds": 104,
+          "odds": -106,
           "units": 0.5,
           "confidence": 3,
-          "event": "NBA · Nets @ Thunder",
+          "event": "Hawks @ Heat",
           "time": "4:30 PM PT",
-          "reasoning": "Pickswise and Sports Mole both take the Over. OKC is without Holmgren, Jalen Williams and Wallace and has allowed 113+ in six straight games, and Brooklyn's defense ranks 29th. Eight of OKC's last nine games went Over. Playable to 225.5.",
+          "reasoning": "Two sources agree; both teams play fast and Miami's defense is weak. Take the lowest total you can find; skip above 236.5.",
           "sources": [
-            {"title": "Pickswise NBA best bets", "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-november-30-picks-predictions/"},
-            {"title": "Sports Mole NBA picks", "url": "https://sportsmole.co.uk/basketball/washington-wizards/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-november-2026_610188.html"}
+            {"title": "OutKick NBA best bets", "url": "https://www.foxnews.com/outkick-betting/nba-best-bets-tuesday-dec-1-hawks-vs-heat-knicks-vs-bulls-best-player-props"}
           ]
         },
         {
-          "pick": "Washington State +10.5",
+          "pick": "Portland Trail Blazers moneyline",
+          "market": "Moneyline",
+          "odds": -130,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Timberwolves @ Trail Blazers",
+          "time": "8:00 PM PT",
+          "reasoning": "Extra pick. Dimers' top NBA edge tonight: a 62.7% chance to win (6.2% edge). Portland is on its fourth straight home game. Playable to -140.",
+          "sources": [
+            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-01-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Utah Jazz +3.5",
+          "market": "Spread",
+          "odds": 104,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Jazz @ Warriors",
+          "time": "7:00 PM PT",
+          "reasoning": "Extra pick. Dimers' model gives Utah a 54% chance to cover (5% edge). Playable to +3.",
+          "sources": [
+            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-01-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Cleveland Cavaliers moneyline",
+          "market": "Moneyline",
+          "odds": -138,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Pacers @ Cavaliers",
+          "time": "4:00 PM PT",
+          "reasoning": "Extra pick. Dimers gives Cleveland a 62.7% chance to win (4.7% edge). Playable to -145 (about 59¢ on Kalshi).",
+          "sources": [
+            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-01-2026-ac"}
+          ]
+        },
+        {
+          "pick": "LA Clippers +6.5",
+          "market": "Spread",
+          "odds": 106,
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Clippers @ Suns",
+          "time": "6:00 PM PT",
+          "reasoning": "Extra pick, small edge. Dimers gives the Clippers a 52.7% chance to cover. Playable to +6.",
+          "sources": [
+            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-01-2026-ac"}
+          ]
+        }
+      ],
+      "parlay": [],
+      "props": [
+        {
+          "pick": "Jalen Brunson 25+ points",
+          "market": "Player prop",
+          "odds": -167,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Knicks @ Bulls",
+          "time": "5:00 PM PT",
+          "reasoning": "Extra pick. OutKick: he scored 38 and 33 in the first two games against Chicago, and the Bulls allow the most points in the NBA. Expensive price.",
+          "sources": [
+            {"title": "OutKick NBA best bets", "url": "https://www.foxnews.com/outkick-betting/nba-best-bets-tuesday-dec-1-hawks-vs-heat-knicks-vs-bulls-best-player-props"}
+          ]
+        },
+        {
+          "pick": "Joel Embiid UNDER 24.5 points",
+          "market": "Player prop",
+          "odds": -121,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Grizzlies @ 76ers",
+          "time": "4:00 PM PT",
+          "reasoning": "Extra pick. OutKick: it's his first game back from a foot issue, so his minutes may be limited. Projections have him near 20 points. If he's ruled out, the bet is usually voided.",
+          "sources": [
+            {"title": "OutKick NBA best bets", "url": "https://www.foxnews.com/outkick-betting/nba-best-bets-tuesday-dec-1-hawks-vs-heat-knicks-vs-bulls-best-player-props"}
+          ]
+        },
+        {
+          "pick": "Cedric Coward OVER 7.5 rebounds",
+          "market": "Player prop",
+          "odds": -125,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Grizzlies @ 76ers",
+          "time": "4:00 PM PT",
+          "reasoning": "Extra pick. OutKick: he averages 8.2 rebounds, had 13 on Sunday, and projects for 10+ with Embiid possibly limited.",
+          "sources": [
+            {"title": "OutKick NBA best bets", "url": "https://www.foxnews.com/outkick-betting/nba-best-bets-tuesday-dec-1-hawks-vs-heat-knicks-vs-bulls-best-player-props"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cbb",
+      "label": "College Hoops",
+      "icon": "🎓",
+      "slate": "Big Tuesday (PT): Arkansas @ UNC 4:30, Texas @ Louisville 6:00, Duke @ Florida 6:30, plus Iowa @ Purdue and Florida State @ Tennessee at 4:00. Sources split on Ole Miss @ Virginia Tech, so it's skipped.",
+      "straight": [
+        {
+          "pick": "Arkansas moneyline",
+          "market": "Moneyline",
+          "odds": -105,
+          "units": 0.5,
+          "confidence": 3,
+          "event": "Arkansas @ North Carolina",
+          "time": "4:30 PM PT",
+          "reasoning": "Dimers and a second column both back Arkansas. Playable to -115.",
+          "sources": [
+            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-01-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Duke +3.5",
           "market": "Spread",
           "odds": -110,
           "units": 0.5,
-          "confidence": 3,
-          "event": "NCAAB · Washington State @ Murray State",
-          "time": "Check listing",
-          "reasoning": "RotoWire and Covers both take Washington State. WSU has been close in every loss (including a 4-point loss to Duke), and Murray State hasn't played in 10 days. The line has moved from 9.5 to 10.5. Playable to +10.",
+          "confidence": 2,
+          "event": "NCAAB · Duke @ Florida",
+          "time": "6:30 PM PT",
+          "reasoning": "RotoWire and a second column take Duke: its defense ranks 6th in adjusted efficiency against Florida's 30th, Florida rarely forces turnovers, and Duke just beat UConn by 14. Covers picks Florida to win, so confidence stays at 2. Some books have +4.5; take it if you can. Playable to +3.",
           "sources": [
-            {"title": "RotoWire CBB best bets", "url": "https://www.rotowire.com/cbasketball/article/college-basketball-best-bets-today-picks-odds-predictions-for-monday-november-30-149392"},
-            {"title": "Covers CBB picks", "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-30-2026"}
+            {"title": "RotoWire CBB best bets", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-tuesday-december-1-149472"},
+            {"title": "Tuesday CBB picks column", "url": "https://www.jammin999fm.com/2026/12/01/college-basketball-picks-for-tuesday-dec-1-duke-vs-florida-texas-vs-louisville-arkansas-vs-unc-more/"}
+          ]
+        },
+        {
+          "pick": "Louisville -4.5",
+          "market": "Spread",
+          "odds": -110,
+          "units": 0.5,
+          "confidence": 2,
+          "event": "NCAAB · Texas @ Louisville",
+          "time": "6:00 PM PT",
+          "reasoning": "RotoWire and Covers both take Louisville: it just won the Players Era tournament (including a 20-point win over Tennessee), and this is Texas's first true road game against the best offense it has seen. A third column takes Texas, so confidence stays at 2. Playable to -5.",
+          "sources": [
+            {"title": "RotoWire CBB best bets", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-tuesday-december-1-149472"},
+            {"title": "Covers CBB picks", "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-dec-1-2026"}
+          ]
+        },
+        {
+          "pick": "Florida State vs Tennessee UNDER 148.5",
+          "market": "Game total",
+          "odds": -105,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Florida State @ Tennessee",
+          "time": "4:00 PM PT",
+          "reasoning": "Extra pick. Tennessee's top-10 defense should slow the pace, and the column expects a score in the 130s. Covers also says FSU hasn't faced a defense like this. Playable to 147.5.",
+          "sources": [
+            {"title": "Tuesday CBB picks column", "url": "https://www.jammin999fm.com/2026/12/01/college-basketball-picks-for-tuesday-dec-1-duke-vs-florida-texas-vs-louisville-arkansas-vs-unc-more/"}
+          ]
+        },
+        {
+          "pick": "Iowa moneyline",
+          "market": "Moneyline",
+          "odds": 105,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Iowa @ Purdue",
+          "time": "4:00 PM PT",
+          "reasoning": "Extra pick. The column rates Iowa the better team on shooting, defense and spacing, with Purdue only a 1.5-point home favorite. Iowa covered for us at Xavier last week.",
+          "sources": [
+            {"title": "Tuesday CBB picks column", "url": "https://www.jammin999fm.com/2026/12/01/college-basketball-picks-for-tuesday-dec-1-duke-vs-florida-texas-vs-louisville-arkansas-vs-unc-more/"}
+          ]
+        },
+        {
+          "pick": "Troy +3.5",
+          "market": "Spread",
+          "odds": -110,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Furman @ Troy",
+          "time": "4:00 PM PT",
+          "reasoning": "Extra pick. Dimers' model gives Troy a 58.4% chance to cover. Playable to +3.",
+          "sources": [
+            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-01-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Wofford +5",
+          "market": "Spread",
+          "odds": -110,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Wofford @ La Salle",
+          "time": "4:00 PM PT",
+          "reasoning": "Extra pick. VSiN: La Salle relies on long jumpers, shoots 30.5% from three, and struggles to get to the rim, which suits Wofford's defense. Playable to +4.5.",
+          "sources": [
+            {"title": "VSiN CBB picks", "url": "https://vsin.com/college-basketball/college-basketball-picks-for-tuesday-december-1-from-adam-burke/"}
+          ]
+        },
+        {
+          "pick": "Middle Tennessee +3.5",
+          "market": "Spread",
+          "odds": -110,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Tennessee Tech @ Middle Tennessee",
+          "time": "4:30 PM PT",
+          "reasoning": "Extra pick. VSiN: Tennessee Tech's rating is inflated by blowouts of weak teams, and Middle Tennessee is rested at home with key players back. Playable to +3.",
+          "sources": [
+            {"title": "VSiN CBB picks", "url": "https://vsin.com/college-basketball/college-basketball-picks-for-tuesday-december-1-from-adam-burke/"}
+          ]
+        },
+        {
+          "pick": "Abilene Christian +4.5",
+          "market": "Spread",
+          "odds": -106,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Abilene Christian @ Pepperdine",
+          "time": "5:00 PM PT",
+          "reasoning": "Extra pick. Dimers' model gives ACU a 58.4% chance to cover. Playable to +4.",
+          "sources": [
+            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-01-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Alcorn State +42.5",
+          "market": "Spread",
+          "odds": -105,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Alcorn State @ Iowa State",
+          "time": "5:00 PM PT",
+          "reasoning": "Extra pick. Dimers' biggest college edge today: a 61% chance to cover. Playable to +41.",
+          "sources": [
+            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-01-2026-ac"}
           ]
         }
       ],
@@ -100,240 +314,8 @@
       "id": "football",
       "label": "Football",
       "icon": "🏈",
-      "slate": "Monday Night Football: Panthers @ Buccaneers, 5:15 PM PT on ESPN. Bucs -2.5 to -3, total 43.5. Carolina leads the NFC South; Tampa won the first meeting 43-13.",
-      "straight": [
-        {
-          "pick": "Tampa Bay Buccaneers -2.5",
-          "market": "Spread",
-          "odds": -124,
-          "units": 0.75,
-          "confidence": 3,
-          "event": "Panthers @ Buccaneers",
-          "time": "5:15 PM PT",
-          "reasoning": "Three sources agree. Tampa's run game against Carolina's weak run defense is the key. Playable to -3.",
-          "sources": [
-            {"title": "Covers MNF", "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-prediction-picks-nov-30-2026"}
-          ]
-        },
-        {
-          "pick": "Panthers vs Buccaneers UNDER 43.5",
-          "market": "Game total",
-          "odds": -105,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Panthers @ Buccaneers",
-          "time": "5:15 PM PT",
-          "reasoning": "Extra pick. Sportsbook Review: all five Panthers road games have gone Under, and Tampa's run-heavy approach and long possessions limit the number of drives. SBR projects Bucs 20, Panthers 17. Playable to 43.",
-          "sources": [
-            {"title": "SBR MNF", "url": "https://www.sportsbookreview.com/picks/nfl/panthers-vs-buccaneers-prediction-odds-picks-week-12-2026/"}
-          ]
-        }
-      ],
-      "parlay": [],
-      "props": [
-        {
-          "pick": "Bucky Irving anytime touchdown",
-          "market": "Player prop",
-          "odds": -125,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Panthers @ Buccaneers",
-          "time": "5:15 PM PT",
-          "reasoning": "Extra pick. Yahoo takes it, and Covers' top play is Irving's rushing yards: he gets about 75% of the carries and the red-zone work, has scored in every game since Mayfield returned, and scored twice against Carolina in Week 6.",
-          "sources": [
-            {"title": "Yahoo MNF", "url": "https://sports.yahoo.com/nfl/betting/article/panthers-bucs-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-175549432.html"},
-            {"title": "Covers MNF", "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-prediction-picks-nov-30-2026"}
-          ]
-        },
-        {
-          "pick": "Bucky Irving OVER 79.5 rushing yards",
-          "market": "Player prop",
-          "odds": -115,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Panthers @ Buccaneers",
-          "time": "5:15 PM PT",
-          "reasoning": "Extra pick. Covers' top pick: Irving has 95+ rushing yards in four of his last six, and Carolina's linebackers are depleted. Price is an estimate; skip above 82.5.",
-          "sources": [
-            {"title": "Covers MNF", "url": "https://www.covers.com/nfl/panthers-vs-buccaneers-prediction-picks-nov-30-2026"}
-          ]
-        },
-        {
-          "pick": "Bryce Young to throw an interception",
-          "market": "Player prop",
-          "odds": -105,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Panthers @ Buccaneers",
-          "time": "5:15 PM PT",
-          "reasoning": "Extra pick. Yahoo: Young has thrown a pick in six of 10 games, and Tampa Bay leads the NFL in interception percentage.",
-          "sources": [
-            {"title": "Yahoo MNF", "url": "https://sports.yahoo.com/nfl/betting/article/panthers-bucs-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-175549432.html"}
-          ]
-        }
-      ]
-    },
-    {
-      "id": "basketball",
-      "label": "NBA",
-      "icon": "🏀",
-      "slate": "Seven games (PT): Hornets @ Wizards and Pistons @ Nuggets 4:00, Lakers @ Rockets and Nets @ Thunder 4:30, Celtics @ Mavs and Spurs @ Bucks 5:00, Kings @ Pelicans 7:00. Sources split on the Spurs-Bucks total, so it's skipped.",
-      "straight": [
-        {
-          "pick": "Houston Rockets -7.5",
-          "market": "Spread",
-          "odds": -105,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Lakers @ Rockets",
-          "time": "4:30 PM PT",
-          "reasoning": "Three sources agree; the Lakers are on the second night of a back-to-back. Take -6.5 if you can. Playable to -7.5.",
-          "sources": [
-            {"title": "BettingPros NBA picks", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-monday-11-30/"}
-          ]
-        },
-        {
-          "pick": "Dallas Mavericks +3.5",
-          "market": "Spread",
-          "odds": -115,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Celtics @ Mavericks",
-          "time": "5:00 PM PT",
-          "reasoning": "Three sources back Dallas; Boston is on the second night of a back-to-back. Playable to +2.5.",
-          "sources": [
-            {"title": "Pickswise NBA best bets", "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-november-30-picks-predictions/"}
-          ]
-        },
-        {
-          "pick": "Thunder vs Nets OVER 224.5",
-          "market": "Game total",
-          "odds": 104,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Nets @ Thunder",
-          "time": "4:30 PM PT",
-          "reasoning": "Two sources agree; OKC is missing three key defenders. Playable to 225.5.",
-          "sources": [
-            {"title": "Pickswise NBA best bets", "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-november-30-picks-predictions/"}
-          ]
-        },
-        {
-          "pick": "Washington Wizards +3.5",
-          "market": "Spread",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Hornets @ Wizards",
-          "time": "4:00 PM PT",
-          "reasoning": "Extra pick, low confidence. Sports Mole takes Washington at home; Charlotte has lost seven straight. No supporting stats given.",
-          "sources": [
-            {"title": "Sports Mole NBA picks", "url": "https://sportsmole.co.uk/basketball/washington-wizards/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-november-2026_610188.html"}
-          ]
-        },
-        {
-          "pick": "Pistons vs Nuggets UNDER 218.5",
-          "market": "Game total",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Pistons @ Nuggets",
-          "time": "4:00 PM PT",
-          "reasoning": "Extra pick, low confidence. Sports Mole takes the Under. No supporting stats given.",
-          "sources": [
-            {"title": "Sports Mole NBA picks", "url": "https://sportsmole.co.uk/basketball/washington-wizards/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--30-november-2026_610188.html"}
-          ]
-        }
-      ],
-      "parlay": [],
-      "props": [
-        {
-          "pick": "Domantas Sabonis 13+ rebounds",
-          "market": "Player prop",
-          "odds": -125,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Kings @ Pelicans",
-          "time": "7:00 PM PT",
-          "reasoning": "Extra pick. TheLines: he leads the league at 13.6 rebounds a game and has hit 13+ in five of his last seven, and New Orleans shoots poorly, creating more misses to grab.",
-          "sources": [
-            {"title": "TheLines NBA picks", "url": "https://www.thelines.com/nba/player-props/expert-nba-picks-player-props-best-nba-bets-today-nov-30/"}
-          ]
-        },
-        {
-          "pick": "Coby White OVER 22.5 points + assists",
-          "market": "Player prop",
-          "odds": -128,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Hornets @ Wizards",
-          "time": "4:00 PM PT",
-          "reasoning": "Extra pick. Pickswise: he scored 37 in his last game and played a season-high 31 minutes, so his minutes limit looks lifted. Washington's defense ranks 24th.",
-          "sources": [
-            {"title": "Pickswise NBA best bets", "url": "https://www.pickswise.com/nba/news/nba-best-bets-today-november-30-picks-predictions/"}
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cbb",
-      "label": "College Hoops",
-      "icon": "🎓",
-      "slate": "A light Monday of college basketball. Tip times weren't listed in the sources; check your app.",
-      "straight": [
-        {
-          "pick": "Washington State +10.5",
-          "market": "Spread",
-          "odds": -110,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Washington State @ Murray State",
-          "time": "Check listing",
-          "reasoning": "RotoWire and Covers both take WSU. Playable to +10.",
-          "sources": [
-            {"title": "RotoWire CBB best bets", "url": "https://www.rotowire.com/cbasketball/article/college-basketball-best-bets-today-picks-odds-predictions-for-monday-november-30-149392"}
-          ]
-        },
-        {
-          "pick": "Houston Christian -13.5",
-          "market": "Spread",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · Western Illinois @ Houston Christian",
-          "time": "Check listing",
-          "reasoning": "Extra pick. RotoWire takes the spread and Covers picks Houston Christian to win. HCU is 5-1 with a top-30 effective field goal rate, won the first meeting by 7 on the road, and Western Illinois has been blown out by better teams. Playable to -14.",
-          "sources": [
-            {"title": "RotoWire CBB best bets", "url": "https://www.rotowire.com/cbasketball/article/college-basketball-best-bets-today-picks-odds-predictions-for-monday-november-30-149392"}
-          ]
-        },
-        {
-          "pick": "Arizona State -22",
-          "market": "Spread",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 1,
-          "event": "NCAAB · Montana @ Arizona State",
-          "time": "Check listing",
-          "reasoning": "Extra pick, low confidence. RotoWire sees small value: Montana is KenPom No. 263 and lost by 41 at Kansas State. Covers also expects a big ASU win. Big spreads are risky.",
-          "sources": [
-            {"title": "RotoWire CBB best bets", "url": "https://www.rotowire.com/cbasketball/article/college-basketball-best-bets-today-picks-odds-predictions-for-monday-november-30-149392"}
-          ]
-        },
-        {
-          "pick": "Montana State moneyline",
-          "market": "Moneyline",
-          "odds": -200,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · Montana State @ South Dakota",
-          "time": "Check listing",
-          "reasoning": "Extra pick. Covers: Montana State has played the 25th-toughest schedule, and South Dakota has one of the worst defenses in the country. Market gives Montana State about 67%. Price is an estimate; skip worse than -210.",
-          "sources": [
-            {"title": "Covers CBB picks", "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-nov-30-2026"}
-          ]
-        }
-      ],
+      "slate": "No NFL until Thursday (Chiefs @ Rams). No picks today.",
+      "straight": [],
       "parlay": [],
       "props": []
     },
