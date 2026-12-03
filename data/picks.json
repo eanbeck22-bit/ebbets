@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-02",
-  "updated": "2026-12-02T10:45:00-08:00",
-  "headline": "Wednesday: an 11-game NBA night and college basketball (Vanderbilt @ Notre Dame, Alabama @ Miami). No NFL until Thursday.",
+  "date": "2026-12-03",
+  "updated": "2026-12-03T05:45:00-08:00",
+  "headline": "Thursday: Chiefs @ Rams on Thursday Night Football, a short NBA night, and college basketball.",
   "record": {
-    "label": "Last board (Tue 12/1)",
-    "wins": 9, "losses": 7, "pushes": 0, "pending": 4,
-    "units": 0.36,
-    "note": "Arkansas won at UNC 83-82 (counted twice), Duke beat Florida outright, Iowa won at Purdue by 1, the Jazz and Clippers both won outright as underdogs, Embiid scored 14 (Under hit), and Troy and Abilene Christian covered. Misses: Hawks-Heat finished at 205 (Over lost, counted twice), Texas beat Louisville 77-64, Florida State-Tennessee went Over, the Pacers beat the Cavs, the Wolves beat Portland, and Wofford lost by 7. Brunson, Coward, Middle Tennessee and Alcorn State couldn't be confirmed. Small winning day. The board is down about 7.3 units since Oct 2."
+    "label": "Last board (Wed 12/2)",
+    "wins": 6, "losses": 10, "pushes": 0, "pending": 0,
+    "units": -2.04,
+    "note": "Bad night for the main picks: the Celtics won by only 6 (-12.5 lost twice) and the Magic beat Dallas 104-96 (Mavs lost twice). Extra picks did better: the Nets won outright at OKC, the Bucks won outright at the Knicks, Raptors +12.5 covered, Robert Morris +3.5 covered, Alabama-Miami stayed Under by half a point, and St. Peter's-Manhattan went Over. Misses: 76ers team total (119), Kings, Notre Dame, Texas A&M (won by 3), LIU, and Arkansas-Pine Bluff. The board is down about 9.4 units since Oct 2."
   },
   "notes": [
+    "Over the last three days, picks where two or more sources agree have gone 3-8. Source agreement isn't showing a real edge right now, so every pick today is 0.5u or less.",
     "Picks labeled 'Extra pick' come from only one source. They're quarter units; bet them small or skip them.",
     "No bet is a lock. 'Confidence' runs 1–5, and nothing on this board is above a 3.",
-    "Odds move. Skip any pick whose price is past the 'playable to' number in its reasoning.",
     "Bet only what you can afford to lose. Help: 1-800-GAMBLER."
   ],
   "sections": [
@@ -19,236 +19,36 @@
       "id": "best",
       "label": "Best of the Day",
       "icon": "★",
-      "slate": "Tuesday this tab went 1-1. Today: two NBA picks where two sources agree and none disagree.",
+      "slate": "Wednesday this tab went 0-2. Today: four sources agree on the Rams, and two agree on the TNF Under.",
       "straight": [
         {
-          "pick": "Boston Celtics -12.5",
+          "pick": "Los Angeles Rams +2.5",
           "market": "Spread",
-          "odds": -105,
+          "odds": -113,
           "units": 0.5,
           "confidence": 3,
-          "event": "NBA · Hornets @ Celtics",
-          "time": "4:30 PM PT",
-          "reasoning": "BettingPros and Deadspin both take Boston. The Celtics beat Charlotte 119-80 last month, allow the fewest points in the NBA, and lead the league in threes, while Charlotte allows the worst three-point percentage and is missing Schroder and Knueppel. Some books have -13.5; take -12.5 if you can. Check that Boston isn't resting starters. Playable to -13.",
+          "event": "NFL · Chiefs @ Rams (TNF)",
+          "time": "5:15 PM PT",
+          "reasoning": "Covers, Yahoo, WagerTalk and Lineups all back the Rams (Lineups and WagerTalk take them to win outright). LA has won five straight, its defense has allowed about 10 points a game over the last four, and the Chiefs have lost three straight road games on a short week after Thanksgiving. Most of the public money is on Kansas City, which flipped the line from Rams -1.5 to Chiefs -2.5. Playable to +2; if you see +3, take it.",
           "sources": [
-            {"title": "BettingPros NBA picks", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-2-2026/"},
-            {"title": "Deadspin NBA best bets", "url": "https://deadspin.com/nba-dec-2nd-best-bets-hornets-vs-celtics-magic-vs-mavericks/"}
+            {"title": "Covers TNF", "url": "https://www.covers.com/nfl/chiefs-vs-rams-prediction-picks-dec-3-2026"},
+            {"title": "Yahoo TNF", "url": "https://sports.yahoo.com/nfl/betting/article/chiefs-at-rams-thursday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-173351650.html"},
+            {"title": "WagerTalk TNF", "url": "https://www.wagertalk.com/news/nfl/chiefs-vs-rams-predictions-picks-and-odds-december-3-2026/"},
+            {"title": "Lineups TNF", "url": "https://www.lineups.com/articles/chiefs-rams-picks-predictions-odds-nfl-week-13/"}
           ]
         },
         {
-          "pick": "Dallas Mavericks moneyline",
-          "market": "Moneyline",
-          "odds": -110,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "NBA · Magic @ Mavericks",
-          "time": "5:00 PM PT",
-          "reasoning": "Dimers' model gives Dallas a 56.3% chance to win, and Deadspin takes Dallas -1.5. The line flipped from Orlando to Dallas, Orlando is missing Banchero, Isaac and two others, and Dallas is 7-3 at home. Playable to -120.",
-          "sources": [
-            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-02-2026-ac"},
-            {"title": "Deadspin NBA best bets", "url": "https://deadspin.com/nba-dec-2nd-best-bets-hornets-vs-celtics-magic-vs-mavericks/"}
-          ]
-        }
-      ],
-      "parlay": [],
-      "props": []
-    },
-    {
-      "id": "basketball",
-      "label": "NBA",
-      "icon": "🏀",
-      "slate": "11 games from 4:00 to 7:30 PM PT. Sources lean opposite ways on Lakers-Pelicans, so it's skipped.",
-      "straight": [
-        {
-          "pick": "Boston Celtics -12.5",
-          "market": "Spread",
-          "odds": -105,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Hornets @ Celtics",
-          "time": "4:30 PM PT",
-          "reasoning": "BettingPros and Deadspin both take Boston. Playable to -13.",
-          "sources": [
-            {"title": "BettingPros NBA picks", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-2-2026/"}
-          ]
-        },
-        {
-          "pick": "Dallas Mavericks moneyline",
-          "market": "Moneyline",
-          "odds": -110,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Magic @ Mavericks",
-          "time": "5:00 PM PT",
-          "reasoning": "Dimers and Deadspin both back Dallas. Playable to -120.",
-          "sources": [
-            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-02-2026-ac"}
-          ]
-        },
-        {
-          "pick": "Brooklyn Nets +11.5",
-          "market": "Spread",
-          "odds": 103,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Nets @ Thunder",
-          "time": "5:00 PM PT",
-          "reasoning": "Extra pick. Dimers' top NBA edge: a 56.1% chance to cover (6.9% edge). OKC is still missing several players, and Brooklyn lost by only 8 to OKC on Monday. Playable to +11.",
-          "sources": [
-            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-02-2026-ac"}
-          ]
-        },
-        {
-          "pick": "Toronto Raptors +12.5",
-          "market": "Spread",
-          "odds": 107,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Raptors @ Spurs",
-          "time": "5:00 PM PT",
-          "reasoning": "Extra pick. Dimers gives Toronto a 53.8% chance to cover (5.5% edge). Playable to +12.",
-          "sources": [
-            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-02-2026-ac"}
-          ]
-        },
-        {
-          "pick": "Milwaukee Bucks +7.5",
-          "market": "Spread",
-          "odds": 100,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Bucks @ Knicks",
-          "time": "5:00 PM PT",
-          "reasoning": "Extra pick. Dimers gives Milwaukee a 55.4% chance to cover (5.4% edge). The Knicks just lost to the Bulls. Playable to +7.",
-          "sources": [
-            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-02-2026-ac"}
-          ]
-        },
-        {
-          "pick": "Philadelphia 76ers team total UNDER 109.5",
-          "market": "Team total",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Nuggets @ 76ers",
-          "time": "4:00 PM PT",
-          "reasoning": "Extra pick. BettingPros: Philly hasn't topped 111 in five straight games and is without Jaylen Brown. It scored 103 last night. Playable to 108.5.",
-          "sources": [
-            {"title": "BettingPros NBA picks", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-2-2026/"}
-          ]
-        },
-        {
-          "pick": "Sacramento Kings +10.5",
-          "market": "Spread",
-          "odds": 100,
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Kings @ Suns",
-          "time": "6:00 PM PT",
-          "reasoning": "Extra pick, smaller edge. Dimers gives the Kings a 54% chance to cover (4% edge). Playable to +10.",
-          "sources": [
-            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-02-2026-ac"}
-          ]
-        }
-      ],
-      "parlay": [],
-      "props": []
-    },
-    {
-      "id": "cbb",
-      "label": "College Hoops",
-      "icon": "🎓",
-      "slate": "Wednesday college basketball. Every pick comes from one source, so they're all extra picks at a quarter unit. Some tip times weren't listed.",
-      "straight": [
-        {
-          "pick": "Notre Dame +6.5",
-          "market": "Spread",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · Vanderbilt @ Notre Dame",
-          "time": "Check listing",
-          "reasoning": "Extra pick. RotoWire: Notre Dame makes 44% of its threes (best in the country) and 56% of its twos, and this is only Vanderbilt's third true road game. Playable to +6.",
-          "sources": [
-            {"title": "RotoWire CBB best bets", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-wednesday-december-2-149620"}
-          ]
-        },
-        {
-          "pick": "Alabama vs Miami UNDER 169.5",
+          "pick": "Chiefs vs Rams UNDER 43.5",
           "market": "Game total",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · Alabama @ Miami",
-          "time": "Check listing",
-          "reasoning": "Extra pick. RotoWire: Miami rarely shoots threes and makes under 31%, Alabama's interior defense ranks 13th, and their first meeting (168) came with Alabama shooting 14-of-35 from three. Playable to 168.5.",
+          "odds": -108,
+          "units": 0.5,
+          "confidence": 3,
+          "event": "NFL · Chiefs @ Rams (TNF)",
+          "time": "5:15 PM PT",
+          "reasoning": "WagerTalk's GoldSheet and Covers both lean Under. The Rams' last four games all went Under, LA is missing Nacua and Adams, and both defenses are near the top of the league. The total has dropped from 46.5 even with most public money on the Over. WagerTalk projects 23-17. Some books have 42.5; take 43.5 if you can. Skip below 42.5.",
           "sources": [
-            {"title": "RotoWire CBB best bets", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-wednesday-december-2-149620"}
-          ]
-        },
-        {
-          "pick": "Texas A&M -11.5",
-          "market": "Spread",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · Stanford @ Texas A&M",
-          "time": "Check listing",
-          "reasoning": "Extra pick. RotoWire: Stanford has lost three of six and its offense ranks outside the top 100, while A&M's defense is top-20 in turnovers, blocks and steals. A&M has covered for us twice this season. Playable to -12.",
-          "sources": [
-            {"title": "RotoWire CBB best bets", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-wednesday-december-2-149620"}
-          ]
-        },
-        {
-          "pick": "Robert Morris +3.5",
-          "market": "Spread",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · Robert Morris @ IU Indy",
-          "time": "3:30 PM PT",
-          "reasoning": "Extra pick. Dimers' model gives Robert Morris a 58.4% chance to cover (6% edge). Playable to +3.",
-          "sources": [
-            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-02-2026-ac"}
-          ]
-        },
-        {
-          "pick": "LIU +1.5",
-          "market": "Spread",
-          "odds": -105,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · Cornell @ LIU",
-          "time": "4:00 PM PT",
-          "reasoning": "Extra pick. Dimers' model gives LIU a 57.7% chance to cover (6.5% edge). Playable to +1.",
-          "sources": [
-            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-02-2026-ac"}
-          ]
-        },
-        {
-          "pick": "St. Peter's vs Manhattan OVER 127.5",
-          "market": "Game total",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · St. Peter's @ Manhattan",
-          "time": "4:00 PM PT",
-          "reasoning": "Extra pick. Dimers' model gives the Over a 58% chance (5.6% edge). Playable to 128.5.",
-          "sources": [
-            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-02-2026-ac"}
-          ]
-        },
-        {
-          "pick": "Arkansas-Pine Bluff +41.5",
-          "market": "Spread",
-          "odds": -104,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · Arkansas-Pine Bluff @ Saint Louis",
-          "time": "5:00 PM PT",
-          "reasoning": "Extra pick. Dimers' biggest college edge today: a 59% chance to cover (8% edge). Playable to +40.",
-          "sources": [
-            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-02-2026-ac"}
+            {"title": "WagerTalk TNF", "url": "https://www.wagertalk.com/news/nfl/chiefs-vs-rams-predictions-picks-and-odds-december-3-2026/"},
+            {"title": "Covers TNF", "url": "https://www.covers.com/nfl/chiefs-vs-rams-prediction-picks-dec-3-2026"}
           ]
         }
       ],
@@ -259,8 +59,162 @@
       "id": "football",
       "label": "Football",
       "icon": "🏈",
-      "slate": "No NFL until Thursday Night Football. No picks today.",
-      "straight": [],
+      "slate": "Thursday Night Football: Chiefs @ Rams, 5:15 PM PT on Prime Video (SoFi Stadium). Chiefs -2.5, total 42.5–43.5 (opened 46.5).",
+      "straight": [
+        {
+          "pick": "Los Angeles Rams +2.5",
+          "market": "Spread",
+          "odds": -113,
+          "units": 0.5,
+          "confidence": 3,
+          "event": "Chiefs @ Rams",
+          "time": "5:15 PM PT",
+          "reasoning": "Four sources agree. Playable to +2.",
+          "sources": [
+            {"title": "WagerTalk TNF", "url": "https://www.wagertalk.com/news/nfl/chiefs-vs-rams-predictions-picks-and-odds-december-3-2026/"}
+          ]
+        },
+        {
+          "pick": "Chiefs vs Rams UNDER 43.5",
+          "market": "Game total",
+          "odds": -108,
+          "units": 0.5,
+          "confidence": 3,
+          "event": "Chiefs @ Rams",
+          "time": "5:15 PM PT",
+          "reasoning": "Two sources agree. Skip below 42.5.",
+          "sources": [
+            {"title": "Covers TNF", "url": "https://www.covers.com/nfl/chiefs-vs-rams-prediction-picks-dec-3-2026"}
+          ]
+        }
+      ],
+      "parlay": [],
+      "props": [
+        {
+          "pick": "Blake Corum anytime touchdown",
+          "market": "Player prop",
+          "odds": -110,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Chiefs @ Rams",
+          "time": "5:15 PM PT",
+          "reasoning": "Covers and Yahoo both pick it: Corum has scored in seven straight games, has back-to-back 100-yard games, and gets the goal-line work.",
+          "sources": [
+            {"title": "Yahoo TNF", "url": "https://sports.yahoo.com/nfl/betting/article/chiefs-at-rams-thursday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-173351650.html"},
+            {"title": "Covers TNF", "url": "https://www.covers.com/nfl/chiefs-vs-rams-prediction-picks-dec-3-2026"}
+          ]
+        },
+        {
+          "pick": "Patrick Mahomes UNDER 250 passing yards",
+          "market": "Player prop",
+          "odds": -110,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Chiefs @ Rams",
+          "time": "5:15 PM PT",
+          "reasoning": "Extra pick. Yahoo: few quarterbacks have topped 250 against the Rams, who held Green Bay and Washington's passers to low totals. Skip below 245.5.",
+          "sources": [
+            {"title": "Yahoo TNF", "url": "https://sports.yahoo.com/nfl/betting/article/chiefs-at-rams-thursday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-173351650.html"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basketball",
+      "label": "NBA",
+      "icon": "🏀",
+      "slate": "Short NBA night (PT): Wizards @ Heat 4:30, Cavaliers @ Bulls 5:00, Jazz @ Trail Blazers 7:00. Sources split on Heat-Wizards and Cavs-Bulls, so those are skipped.",
+      "straight": [
+        {
+          "pick": "Utah Jazz +10.5",
+          "market": "Spread",
+          "odds": -108,
+          "units": 0.5,
+          "confidence": 2,
+          "event": "Jazz @ Trail Blazers",
+          "time": "7:00 PM PT",
+          "reasoning": "Dimers (54.8% to cover) and VegasOdds both take Utah. The Jazz have won two straight, including an outright win at Golden State that covered for us Tuesday. Portland is missing Lillard, Sharpe, Krejci and Robert Williams, and Avdija isn't fully healthy. Dimers' edge is small, so confidence is 2. Playable to +10.",
+          "sources": [
+            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-03-2026-ac"},
+            {"title": "VegasOdds NBA picks", "url": "https://www.vegasodds.com/nfl/picks/best-nba-picks-today-ats-over-under-moneyline-bets-dec-3/"}
+          ]
+        }
+      ],
+      "parlay": [],
+      "props": []
+    },
+    {
+      "id": "cbb",
+      "label": "College Hoops",
+      "icon": "🎓",
+      "slate": "Thursday college basketball. These are all Dimers model plays, so they're extra picks at a quarter unit.",
+      "straight": [
+        {
+          "pick": "James Madison vs Elon UNDER 146.5",
+          "market": "Game total",
+          "odds": 104,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · James Madison @ Elon",
+          "time": "4:00 PM PT",
+          "reasoning": "Extra pick. Dimers' model gives the Under a 54.8% chance at a plus price (5.8% edge). Playable to 145.5.",
+          "sources": [
+            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-03-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Idaho +1.5",
+          "market": "Spread",
+          "odds": -121,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Idaho @ Northern Colorado",
+          "time": "5:00 PM PT",
+          "reasoning": "Extra pick. Dimers' model gives Idaho a 60.5% chance to cover (5.8% edge). Playable to +1.",
+          "sources": [
+            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-03-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Montana +1.5",
+          "market": "Spread",
+          "odds": -102,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Montana @ Northern Arizona",
+          "time": "5:00 PM PT",
+          "reasoning": "Extra pick. Dimers' model gives Montana a 55.6% chance to cover (5.1% edge). Playable to +1.",
+          "sources": [
+            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-03-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Utah Valley -6.5",
+          "market": "Spread",
+          "odds": -102,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Utah Valley @ Long Beach State",
+          "time": "7:00 PM PT",
+          "reasoning": "Extra pick. Dimers' top college game today: Utah Valley wins 76.5% of the time and covers 55%. Playable to -7.",
+          "sources": [
+            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-03-2026-ac"}
+          ]
+        },
+        {
+          "pick": "UC Riverside vs UC Irvine OVER 144.5",
+          "market": "Game total",
+          "odds": -105,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · UC Riverside @ UC Irvine",
+          "time": "7:00 PM PT",
+          "reasoning": "Extra pick. Dimers' model gives the Over a 56% chance (4.7% edge). Playable to 145.5.",
+          "sources": [
+            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-03-2026-ac"}
+          ]
+        }
+      ],
       "parlay": [],
       "props": []
     },
