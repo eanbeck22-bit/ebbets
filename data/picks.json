@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-07",
-  "updated": "2026-12-07T10:45:00-08:00",
-  "headline": "Monday: Cowboys @ Seahawks on Monday Night Football, a 4-game NBA night, and Indiana @ Iowa in college hoops.",
+  "date": "2026-12-08",
+  "updated": "2026-12-08T10:30:00-08:00",
+  "headline": "Tuesday: NBA Cup semifinals (Celtics @ Hawks, Spurs @ Grizzlies) and the Jimmy V Classic (Houston vs Alabama, Duke vs Georgia). No NFL.",
   "record": {
-    "label": "Last board (Thu 12/3)",
-    "wins": 5, "losses": 7, "pushes": 0, "pending": 0,
-    "units": -0.38,
-    "note": "The Chiefs beat the Rams 17-10, so Rams +2.5 lost (counted twice) but the Under hit easily (27 total, counted twice). Corum ran for 107 but didn't score, and Mahomes threw for 315 (Under 250 lost). Jazz +10.5 covered in a 9-point loss, Montana won outright, and UC Riverside-UC Irvine went Over. Misses: JMU-Elon went to overtime and finished at 148, Idaho lost by 2, and Utah Valley lost. The board is down about 9.8 units since Oct 2."
+    "label": "Last board (Mon 12/7)",
+    "wins": 8, "losses": 9, "pushes": 0, "pending": 1,
+    "units": -0.50,
+    "note": "The Pacers crushed Miami 138-110 and the Nets blew out the Bulls 118-91 (both counted twice). Also hit: Raptors -5.5 (won by 6), Scottie Barnes over 24.5 (he scored 54), Penn -3.5, and FDU +17 (lost by 1). Misses: Seattle routed Dallas 36-10 and Indiana beat Iowa 91-71 (both counted twice), Dak had 16 completions, the Warriors won by only 1 (-3.5), Ole Miss won by exactly 21 (-21.5), and East Texas A&M and Alabama State lost big. Oubre couldn't be confirmed. The board is down about 10.3 units since Oct 2."
   },
   "notes": [
     "Picks labeled 'Extra pick' come from only one source. They're quarter units; bet them small or skip them.",
@@ -19,66 +19,215 @@
       "id": "best",
       "label": "Best of the Day",
       "icon": "★",
-      "slate": "Thursday this tab went 1-1. Today: five sources agree on Dallas, and two or more agree on the Pacers, Nets and Iowa.",
+      "slate": "Monday this tab went 2-2. Today: three sources back Boston and three back Illinois.",
       "straight": [
         {
-          "pick": "Dallas Cowboys +6.5",
+          "pick": "Boston Celtics -5.5",
           "market": "Spread",
-          "odds": -108,
+          "odds": -105,
           "units": 0.5,
           "confidence": 3,
-          "event": "NFL · Cowboys @ Seahawks (MNF)",
-          "time": "5:15 PM PT",
-          "reasoning": "Action Network, Yahoo, WagerTalk, Sportsbook Review and Dimers all take Dallas. The Cowboys score 31.3 points a game, the Bears just moved the ball easily on Seattle, and Seattle scored only 17 at San Francisco. Projected scores range from Seattle by 3 to Seattle by 6. Take +7 if your book has it. Playable to +6; skip at +5.5.",
+          "event": "NBA Cup semifinal · Celtics @ Hawks",
+          "time": "4:00 PM PT",
+          "reasoning": "Action Network (projects Celtics -6.2), DraftKings Network and Dimers (70% to win) all back Boston; the Sports Gambling Podcast takes Atlanta. Boston allows a league-low 103 points a game and Queta should dominate an undersized Hawks frontcourt. Playable to -6; skip at -6.5.",
           "sources": [
-            {"title": "Action Network MNF", "url": "https://www.actionnetwork.com/nfl/dallas-cowboys-vs-seattle-seahawks-prediction-pick-odds-nfl-monday-night-football-december-7"},
-            {"title": "Yahoo MNF", "url": "https://sports.yahoo.com/nfl/betting/article/cowboys-seahawks-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-145347619.html"},
-            {"title": "WagerTalk MNF", "url": "https://www.wagertalk.com/news/nfl/cowboys-vs-seahawks-predictions-picks-and-odds-december-7-2026/"},
-            {"title": "SBR MNF", "url": "https://www.sportsbookreview.com/picks/nfl/cowboys-vs-seahawks-prediction-odds-picks-week-13-2026/"},
-            {"title": "Dimers MNF", "url": "https://www.dimers.com/nfl/news/dallas-cowboys-vs-seattle-seahawks-prediction-week-13-2026-ac"}
+            {"title": "Action Network NBA Cup", "url": "https://www.actionnetwork.com/nba/nba-cup-best-bets-for-hawks-vs-celtics-grizzlies-vs-spurs-tuesday-december-8"},
+            {"title": "DraftKings Network NBA", "url": "https://dknetwork.draftkings.com/2026/12/08/nba-public-betting-trends-tuesday-december-8/"},
+            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-08-2026-ac"}
           ]
         },
         {
-          "pick": "Indiana Pacers moneyline",
-          "market": "Moneyline",
+          "pick": "Illinois -11.5",
+          "market": "Spread",
+          "odds": -110,
+          "units": 0.5,
+          "confidence": 3,
+          "event": "NCAAB · Illinois @ Minnesota",
+          "time": "4:00 PM PT",
+          "reasoning": "Action Network, TheLines and Tony's Picks all take No. 4 Illinois; TheRx takes Minnesota +11. Some books have -10.5; take the lower number if you can. Playable to -12.5.",
+          "sources": [
+            {"title": "Action Network CBB picks", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-tuesday-december-8"},
+            {"title": "TheLines CBB picks", "url": "https://www.thelines.com/college-basketball/picks/college-basketball-picks-parlays-for-dec-8-back-the-big-ten/"},
+            {"title": "Tony's Picks CBB", "url": "https://www.tonyspicks.com/2026/12/07/college-basketball-best-bets-jevon-jones-12-8-26/"}
+          ]
+        }
+      ],
+      "parlay": [],
+      "props": []
+    },
+    {
+      "id": "basketball",
+      "label": "NBA",
+      "icon": "🏀",
+      "slate": "NBA Cup semifinals on Prime Video (PT): Celtics @ Hawks 4:00, Spurs @ Grizzlies 6:30.",
+      "straight": [
+        {
+          "pick": "Boston Celtics -5.5",
+          "market": "Spread",
+          "odds": -105,
+          "units": 0.5,
+          "confidence": 3,
+          "event": "Celtics @ Hawks",
+          "time": "4:00 PM PT",
+          "reasoning": "Three sources back Boston. Playable to -6.",
+          "sources": [
+            {"title": "Action Network NBA Cup", "url": "https://www.actionnetwork.com/nba/nba-cup-best-bets-for-hawks-vs-celtics-grizzlies-vs-spurs-tuesday-december-8"}
+          ]
+        },
+        {
+          "pick": "Memphis Grizzlies +8.5",
+          "market": "Spread",
+          "odds": -110,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Spurs @ Grizzlies",
+          "time": "6:30 PM PT",
+          "reasoning": "DraftKings Network and the Sports Gambling Podcast take Memphis: the Grizzlies are 16-8 against the spread and the Spurs 9-15, and 77% of the spread money is on Memphis. But BettingPros expects Memphis to score under 107, so it's a quarter unit. Playable to +8.",
+          "sources": [
+            {"title": "DraftKings Network NBA", "url": "https://dknetwork.draftkings.com/2026/12/08/nba-public-betting-trends-tuesday-december-8/"},
+            {"title": "Sports Gambling Podcast NBA", "url": "https://www.sportsgamblingpodcast.com/2026/12/07/nba-picks-preview-predictions-for-tuesday-dec-8th/"}
+          ]
+        },
+        {
+          "pick": "Hawks team total UNDER 105.5",
+          "market": "Team total",
+          "odds": -110,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Celtics @ Hawks",
+          "time": "4:00 PM PT",
+          "reasoning": "Extra pick. BettingPros: Atlanta scored only 87 in its earlier meeting with Boston, which allows a league-low 103 points a game. Playable to 104.5.",
+          "sources": [
+            {"title": "BettingPros NBA picks", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-8-2026/"}
+          ]
+        }
+      ],
+      "parlay": [],
+      "props": [
+        {
+          "pick": "Victor Wembanyama OVER 30.5 points",
+          "market": "Player prop",
+          "odds": -106,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Spurs @ Grizzlies",
+          "time": "6:30 PM PT",
+          "reasoning": "Extra pick. BettingPros: he's scored 32+ in six of his last seven games.",
+          "sources": [
+            {"title": "BettingPros NBA picks", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-8-2026/"}
+          ]
+        },
+        {
+          "pick": "Neemias Queta OVER 9.5 points",
+          "market": "Player prop",
+          "odds": -131,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Celtics @ Hawks",
+          "time": "4:00 PM PT",
+          "reasoning": "Extra pick. DraftKings Network: he's scored 10+ in eight of his last 10 (averaging 12.4), and Action Network expects him to dominate inside against Atlanta.",
+          "sources": [
+            {"title": "DraftKings Network NBA", "url": "https://dknetwork.draftkings.com/2026/12/08/nba-public-betting-trends-tuesday-december-8/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cbb",
+      "label": "College Hoops",
+      "icon": "🎓",
+      "slate": "Jimmy V Classic at Madison Square Garden: Houston vs Alabama (3:30 PM PT) and Duke vs Georgia (6:00 PM PT). Sources split on Houston-Alabama (four Houston, two Alabama) and on the Duke-Georgia total, so those are skipped.",
+      "straight": [
+        {
+          "pick": "Illinois -11.5",
+          "market": "Spread",
+          "odds": -110,
+          "units": 0.5,
+          "confidence": 3,
+          "event": "Illinois @ Minnesota",
+          "time": "4:00 PM PT",
+          "reasoning": "Three sources back Illinois. Playable to -12.5.",
+          "sources": [
+            {"title": "Action Network CBB picks", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-tuesday-december-8"}
+          ]
+        },
+        {
+          "pick": "Nebraska -7.5",
+          "market": "Spread",
+          "odds": -110,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Nebraska @ Penn State",
+          "time": "Check listing",
+          "reasoning": "RotoWire and Tony's Picks take Nebraska -7.5, and TheLines takes the 8-1 Huskers to win. TheRx takes Penn State +8, so it's a quarter unit. Playable to -8.",
+          "sources": [
+            {"title": "RotoWire CBB best bets", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-tuesday-december-8-150506"},
+            {"title": "Tony's Picks CBB", "url": "https://www.tonyspicks.com/2026/12/07/college-basketball-best-bets-jevon-jones-12-8-26/"}
+          ]
+        },
+        {
+          "pick": "Duke -12.5",
+          "market": "Spread",
+          "odds": -110,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Duke vs Georgia (MSG)",
+          "time": "6:00 PM PT",
+          "reasoning": "Extra pick. Action Network: Duke has nothing else on its schedule after this and should be fully ready. Playable to -13.5.",
+          "sources": [
+            {"title": "Action Network Duke-Georgia", "url": "https://www.actionnetwork.com/ncaab/georgia-bulldogs-vs-duke-blue-devils-prediction-pick-odds-college-basketball-tuesday-december-8"}
+          ]
+        },
+        {
+          "pick": "Mississippi Valley State +43.5",
+          "market": "Spread",
           "odds": -104,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "NBA · Heat @ Pacers",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Mississippi Valley State @ UConn",
           "time": "4:00 PM PT",
-          "reasoning": "Dimers' top NBA play (58% to win, 7% edge), and Covers also takes Indiana. Haliburton is playing. Playable to -115 (about 53¢ on Kalshi).",
+          "reasoning": "Extra pick. Dimers' biggest college edge today: a 62% chance to cover (11% edge). Playable to +42.",
           "sources": [
-            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-07-2026-ac"},
-            {"title": "Covers NBA moneyline picks", "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-7-2026"}
+            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-08-2026-ac"}
           ]
         },
         {
-          "pick": "Brooklyn Nets +3.5",
+          "pick": "Colgate +14.5",
           "market": "Spread",
           "odds": -110,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "NBA · Nets @ Bulls",
-          "time": "5:00 PM PT",
-          "reasoning": "Action Network takes Brooklyn +3.5 and Covers takes the Nets to win outright. Brooklyn covered for us at OKC last week. Playable to +3.",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Colgate @ Syracuse",
+          "time": "Check listing",
+          "reasoning": "Extra pick. The Sports Gambling Podcast's favorite bet of the day. Playable to +14.",
           "sources": [
-            {"title": "Action Network NBA best bets", "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-pacers-vs-heat-pelicans-vs-warriors-more-monday-december-7"},
-            {"title": "Covers NBA moneyline picks", "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-7-2026"}
+            {"title": "Sports Gambling Podcast CBB", "url": "https://www.sportsgamblingpodcast.com/2026/12/07/college-basketball-picks-for-december-8th-ncaa-basketball-banter-best-bets-ep-1300/"}
           ]
         },
         {
-          "pick": "Iowa -2.5",
+          "pick": "Wisconsin -2.5",
           "market": "Spread",
           "odds": -110,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "NCAAB · Indiana @ Iowa",
-          "time": "4:00 PM PT",
-          "reasoning": "RotoWire, Action Network and Dimers (65% to win) all back Iowa against unbeaten Indiana; Covers leans Indiana. The market still favors Iowa despite Indiana's perfect record. Take -1.5 or -2 if you can. Playable to -2.5.",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Purdue @ Wisconsin",
+          "time": "Check listing",
+          "reasoning": "Extra pick. Sports Gambling Podcast: Wisconsin scores well inside, has the better defense, and Purdue lacks athleticism. Playable to -3.",
           "sources": [
-            {"title": "RotoWire CBB best bets", "url": "https://www.rotowire.com/cbasketball/article/college-basketball-best-bets-today-picks-odds-predictions-for-monday-december-7-150363"},
-            {"title": "Action Network CBB picks", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-7"},
-            {"title": "Dimers CBB best bets", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-07-2026-ac"}
+            {"title": "Sports Gambling Podcast CBB", "url": "https://www.sportsgamblingpodcast.com/2026/12/08/college-basketball-preview-picks-and-best-bets-for-december-8-2/"}
+          ]
+        },
+        {
+          "pick": "Queens +11.5",
+          "market": "Spread",
+          "odds": -110,
+          "units": 0.25,
+          "confidence": 2,
+          "event": "NCAAB · Queens @ Colorado State",
+          "time": "Check listing",
+          "reasoning": "Extra pick. Sports Gambling Podcast: neither team rebounds well and Colorado State has struggled against the spread. Playable to +11.",
+          "sources": [
+            {"title": "Sports Gambling Podcast CBB", "url": "https://www.sportsgamblingpodcast.com/2026/12/08/college-basketball-preview-picks-and-best-bets-for-december-8-2/"}
           ]
         }
       ],
@@ -89,218 +238,8 @@
       "id": "football",
       "label": "Football",
       "icon": "🏈",
-      "slate": "Monday Night Football: Cowboys @ Seahawks, 5:15 PM PT on ESPN. Seahawks -6.5 to -7, total 51.5. Sources split on the total (three Under, two Over), so it's skipped.",
-      "straight": [
-        {
-          "pick": "Dallas Cowboys +6.5",
-          "market": "Spread",
-          "odds": -108,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Cowboys @ Seahawks",
-          "time": "5:15 PM PT",
-          "reasoning": "Five sources agree. Take +7 if available; playable to +6.",
-          "sources": [
-            {"title": "SBR MNF", "url": "https://www.sportsbookreview.com/picks/nfl/cowboys-vs-seahawks-prediction-odds-picks-week-13-2026/"}
-          ]
-        }
-      ],
-      "parlay": [],
-      "props": [
-        {
-          "pick": "Dak Prescott OVER 23.5 completions",
-          "market": "Player prop",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Cowboys @ Seahawks",
-          "time": "5:15 PM PT",
-          "reasoning": "Extra pick. Yahoo: as a road underdog with a high-volume passing offense, Dallas should throw a lot.",
-          "sources": [
-            {"title": "Yahoo MNF", "url": "https://sports.yahoo.com/nfl/betting/article/cowboys-seahawks-monday-night-football-betting-odds-picks-and-predictions-best-bets-player-props-145347619.html"}
-          ]
-        }
-      ]
-    },
-    {
-      "id": "basketball",
-      "label": "NBA",
-      "icon": "🏀",
-      "slate": "Four games (PT): Heat @ Pacers 4:00, Hornets @ Raptors 4:30, Nets @ Bulls 5:00, Warriors @ Pelicans 5:00. Sources split on the Heat-Pacers total, so it's skipped.",
-      "straight": [
-        {
-          "pick": "Indiana Pacers moneyline",
-          "market": "Moneyline",
-          "odds": -104,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Heat @ Pacers",
-          "time": "4:00 PM PT",
-          "reasoning": "Dimers and Covers both back Indiana. Playable to -115.",
-          "sources": [
-            {"title": "Dimers NBA best bets", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-07-2026-ac"}
-          ]
-        },
-        {
-          "pick": "Brooklyn Nets +3.5",
-          "market": "Spread",
-          "odds": -110,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Nets @ Bulls",
-          "time": "5:00 PM PT",
-          "reasoning": "Action Network and Covers both back Brooklyn. Playable to +3.",
-          "sources": [
-            {"title": "Action Network NBA best bets", "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-pacers-vs-heat-pelicans-vs-warriors-more-monday-december-7"}
-          ]
-        },
-        {
-          "pick": "Toronto Raptors -5.5",
-          "market": "Spread",
-          "odds": -112,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Hornets @ Raptors",
-          "time": "4:30 PM PT",
-          "reasoning": "BettingPros takes Toronto -5.5 and Covers has the Raptors as the night's biggest favorite (68%), but Action Network takes Charlotte +6.5, so it's a quarter unit. Playable to -6.",
-          "sources": [
-            {"title": "BettingPros NBA picks", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-monday-12-7-2026/"}
-          ]
-        },
-        {
-          "pick": "Golden State Warriors -3.5",
-          "market": "Spread",
-          "odds": -105,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Warriors @ Pelicans",
-          "time": "5:00 PM PT",
-          "reasoning": "DraftKings Network and Action Network take Golden State: New Orleans is 4-9 at home and allows 120.8 points a game (29th), and 82% of the spread money is on the Warriors. Covers leans Pelicans, so it's a quarter unit. Playable to -4.",
-          "sources": [
-            {"title": "DraftKings Network NBA", "url": "https://dknetwork.draftkings.com/2026/12/07/nba-public-betting-trends-monday-december-7/"},
-            {"title": "Action Network NBA best bets", "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-pacers-vs-heat-pelicans-vs-warriors-more-monday-december-7"}
-          ]
-        }
-      ],
-      "parlay": [],
-      "props": [
-        {
-          "pick": "Kelly Oubre Jr. OVER 12.5 points",
-          "market": "Player prop",
-          "odds": 100,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "76ers game (check listing)",
-          "time": "Check listing",
-          "reasoning": "DraftKings Network and RotoBaller both pick it: he's scored 13+ in nine of his last 10 games (averaging 15.9). Some books have 11.5, which is better.",
-          "sources": [
-            {"title": "DraftKings Network NBA", "url": "https://dknetwork.draftkings.com/2026/12/07/nba-public-betting-trends-monday-december-7/"},
-            {"title": "RotoBaller NBA props", "url": "https://www.rotoballer.com/best-nba-player-prop-bets-for-today-12-7-26/2014778"}
-          ]
-        },
-        {
-          "pick": "Scottie Barnes OVER 24.5 points",
-          "market": "Player prop",
-          "odds": -120,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Hornets @ Raptors",
-          "time": "4:30 PM PT",
-          "reasoning": "Extra pick. Predictem's top prop: Barnes has been carrying Toronto and Charlotte has had trouble slowing him down.",
-          "sources": [
-            {"title": "Predictem NBA props", "url": "https://www.predictem.com/nba/nba-player-prop-picks-tonight-monday-best-bets-dec-7/"}
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cbb",
-      "label": "College Hoops",
-      "icon": "🎓",
-      "slate": "Monday college basketball, headlined by unbeaten Indiana at Iowa (4:00 PM PT). Times are PT.",
-      "straight": [
-        {
-          "pick": "Iowa -2.5",
-          "market": "Spread",
-          "odds": -110,
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Indiana @ Iowa",
-          "time": "4:00 PM PT",
-          "reasoning": "Three sources back Iowa. Playable to -2.5.",
-          "sources": [
-            {"title": "RotoWire CBB best bets", "url": "https://www.rotowire.com/cbasketball/article/college-basketball-best-bets-today-picks-odds-predictions-for-monday-december-7-150363"}
-          ]
-        },
-        {
-          "pick": "Penn -3.5",
-          "market": "Spread",
-          "odds": -111,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · Penn @ Lafayette",
-          "time": "4:00 PM PT",
-          "reasoning": "RotoWire and Action Network take Penn, which has won three straight, but Dimers' model likes Lafayette +3.5, so it's a quarter unit. Playable to -4.5.",
-          "sources": [
-            {"title": "Action Network CBB picks", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-7"}
-          ]
-        },
-        {
-          "pick": "East Texas A&M +12.5",
-          "market": "Spread",
-          "odds": -114,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · East Texas A&M @ Lamar",
-          "time": "4:00 PM PT",
-          "reasoning": "Sports Gambling Podcast and Tony's Picks both take East Texas A&M: it's been more battle-tested on the road, and Lamar has a first-year coach. Playable to +12.",
-          "sources": [
-            {"title": "Sports Gambling Podcast CBB", "url": "https://www.sportsgamblingpodcast.com/2026/12/06/college-basketball-preview-picks-and-best-bets-for-december-7-2/"},
-            {"title": "Tony's Picks CBB", "url": "https://www.tonyspicks.com/2026/12/06/college-basketball-picks-for-december-7-2026/"}
-          ]
-        },
-        {
-          "pick": "Fairleigh Dickinson +17",
-          "market": "Spread",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · Fairleigh Dickinson @ Fordham",
-          "time": "4:00 PM PT",
-          "reasoning": "VSiN takes FDU +17, and Tony's Picks also leans FDU. Playable to +16.",
-          "sources": [
-            {"title": "VSiN CBB picks", "url": "https://vsin.com/college-basketball/college-basketball-picks-for-monday-december-7-from-adam-burke/"}
-          ]
-        },
-        {
-          "pick": "Ole Miss -21.5",
-          "market": "Spread",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · William & Mary @ Ole Miss",
-          "time": "5:00 PM PT",
-          "reasoning": "Action Network and the Sports Gambling Podcast (its favorite bet of the day) both take Ole Miss. Big spreads are risky. Playable to -23.5.",
-          "sources": [
-            {"title": "Action Network CBB picks", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-7"},
-            {"title": "Sports Gambling Podcast CBB", "url": "https://www.sportsgamblingpodcast.com/2026/12/07/college-basketball-picks-for-december-7th-ncaa-basketball-banter-best-bets-ep-1297/"}
-          ]
-        },
-        {
-          "pick": "Alabama State +26.5",
-          "market": "Spread",
-          "odds": -110,
-          "units": 0.25,
-          "confidence": 2,
-          "event": "NCAAB · Alabama State @ Oklahoma",
-          "time": "6:00 PM PT",
-          "reasoning": "Action Network and Tony's Picks (its top pick) both take Alabama State; Oklahoma has struggled this season. Playable to +24.5.",
-          "sources": [
-            {"title": "Action Network CBB picks", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-monday-december-7"},
-            {"title": "Tony's Picks CBB", "url": "https://www.tonyspicks.com/2026/12/06/college-basketball-picks-for-december-7-2026/"}
-          ]
-        }
-      ],
+      "slate": "No NFL until Thursday. No picks today.",
+      "straight": [],
       "parlay": [],
       "props": []
     },
