@@ -1,221 +1,346 @@
 {
-  "date": "2026-12-09",
-  "updated": "Wednesday, Dec 9, 2026, 11:00 AM PT",
-  "headline": "College hoops night: the Backyard Brawl and a huge-spread underdog. No NBA tonight; it's back Thursday with 13 games.",
+  "date": "2026-12-10",
+  "updated": "Thursday, Dec 10, 2026, 10:30 AM PT",
+  "headline": "Full Thursday: 13 NBA games, Vikings at Patriots on TNF, and a college card led by Idaho State and Iowa.",
   "record": {
-    "label": "Last board (Tue 12/8)",
-    "wins": 8,
-    "losses": 3,
+    "label": "Last board (Wed 12/9)",
+    "wins": 5,
+    "losses": 2,
     "pushes": 0,
-    "pending": 3,
-    "units": 2.03,
-    "note": "Best night in weeks. Boston beat Atlanta 111-97 (-5.5 won, counted twice) and Illinois won 91-77 at Minnesota (-11.5 won, counted twice). Also hit: Hawks team total under 105.5 (they scored 97), Wembanyama over 30.5 (he had 35), Nebraska -7.5 (won by 29), and Queens +11.5 (lost by 3). Misses: Spurs beat Memphis 109-91 (Grizzlies +8.5), Duke won by 11 (-12.5), and Purdue beat Wisconsin 65-62. MVSU +43.5, Colgate +14.5 and Queta over 9.5 couldn't be confirmed. The board is still down about 8.3 units since Oct 2."
+    "pending": 5,
+    "units": 1.02,
+    "note": "West Virginia routed Pitt 93-59 (moneyline won, counted twice). Also hit: Michigan State -3.5 (won by 10), Cal Baptist +14 (won outright 80-77) and Coastal Carolina +6.5 (won outright 59-53). Misses: Rutgers beat Michigan 83-73, and Utah State beat BYU 95-82. Arkansas-Pine Bluff +44.5 (counted twice), North Alabama, NJIT and New Hampshire couldn't be confirmed. Second winning night in a row; the board is still down about 7.3 units since Oct 2."
   },
   "notes": [
-    "No NBA games tonight. It's the off day after the NBA Cup semifinals. Thursday has a full slate, and the Cup final (Celtics vs. Spurs) is Friday.",
-    "No NFL until Thursday Night Football tomorrow.",
+    "NBA is back with 13 games. The NBA Cup final (Celtics vs. Spurs) is Friday.",
+    "TNF is Vikings at Patriots, 5:15 PM PT on Prime Video. Sources split on the total, so there's only a small spread play.",
     "Extra picks come from a single source at 0.25u. Treat them as lean plays, not locks.",
-    "The board is still in the red for the season. Small stakes only, and sitting out is always fine."
+    "Two good nights don't erase a losing season. Keep stakes small; sitting out is always fine."
   ],
   "sections": [
     {
       "id": "best",
       "label": "Best Bets",
       "icon": "⭐",
-      "slate": "Two plays where three or more sources agree.",
+      "slate": "Three plays where three or more sources agree with none opposed.",
       "straight": [
         {
-          "pick": "West Virginia moneyline",
-          "market": "Moneyline",
-          "odds": "-120",
-          "units": 0.5,
-          "confidence": 3,
-          "event": "West Virginia at Pittsburgh (Backyard Brawl)",
-          "time": "3:00 PM PT",
-          "reasoning": "Action Network (ML), RotoWire (-2.5), Sports Gambling Podcast (-1.5) and Tony's Picks all lean West Virginia. Their case is that WVU is the tougher team, better on twos and better at the line. Playable to -135 on the moneyline, or take -1.5/-2.5 at -110. Skip at -140 or worse. Kalshi: Yes on 'West Virginia wins', up to about 56¢.",
-          "sources": [
-            {"title": "Action Network: 4 NCAAB best bets Dec 9", "url": "https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9"},
-            {"title": "RotoWire: CBB best bets Dec 9", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-wednesday-december-9-150631"},
-            {"title": "Sports Gambling Podcast: CBB Dec 9", "url": "https://www.sportsgamblingpodcast.com/2026/12/09/college-basketball-preview-picks-and-best-bets-for-december-9-2/"}
-          ]
-        },
-        {
-          "pick": "Arkansas-Pine Bluff +44.5",
+          "pick": "Indiana Pacers -5.5",
           "market": "Spread",
           "odds": "-110",
           "units": 0.5,
           "confidence": 3,
-          "event": "Arkansas-Pine Bluff at Murray State",
-          "time": "5:00 PM PT",
-          "reasoning": "Dimers' model has this as its top edge of the day. BetMGM's columnist takes UAPB +44.5, and two Sports Gambling Podcast hosts also play Pine Bluff. Huge spreads are volatile because starters sit late. Playable at +42.5 or higher. Skip below +41. Kalshi: No on 'Murray State wins by over 44.5', up to about 53¢.",
-          "sources": [
-            {"title": "Dimers: CBB best bets Dec 9", "url": "https://www.dimers.com/news/best-bets-12-09-2026-ac"},
-            {"title": "BetMGM: CBB predictions Dec 9", "url": "http://sports.betmgm.com/en/blog/ncaab/best-college-basketball-bets-today-dec-9-2026-cbbtck-bm06/"},
-            {"title": "Sports Gambling Podcast: Ep. 1303", "url": "https://www.sportsgamblingpodcast.com/2026/12/09/college-basketball-picks-for-december-9th-ncaa-basketball-banter-best-bets-ep-1303/"}
-          ]
-        }
-      ],
-      "parlay": [],
-      "props": []
-    },
-    {
-      "id": "basketball",
-      "label": "NBA",
-      "icon": "🏀",
-      "slate": "No NBA games tonight, the off day after the Cup semifinals. Back Thursday with a full slate; the Cup final (Celtics vs. Spurs, Indianapolis) is Friday.",
-      "straight": [],
-      "parlay": [],
-      "props": []
-    },
-    {
-      "id": "cbb",
-      "label": "College Hoops",
-      "icon": "🎓",
-      "slate": "Big Wednesday card: West Virginia-Pitt, Michigan at Rutgers, Michigan State at Maryland, and Utah State at BYU.",
-      "straight": [
-        {
-          "pick": "West Virginia moneyline",
-          "market": "Moneyline",
-          "odds": "-120",
-          "units": 0.5,
-          "confidence": 3,
-          "event": "West Virginia at Pittsburgh",
-          "time": "3:00 PM PT",
-          "reasoning": "Same as Best Bets: four sources back WVU. Playable to -135. Kalshi: Yes on 'West Virginia wins', up to about 56¢.",
-          "sources": [
-            {"title": "Action Network: 4 NCAAB best bets Dec 9", "url": "https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9"},
-            {"title": "Tony's Picks: Dec 9", "url": "https://www.tonyspicks.com/2026/12/09/december-9-college-basketball-picks/"}
-          ]
-        },
-        {
-          "pick": "Arkansas-Pine Bluff +44.5",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Arkansas-Pine Bluff at Murray State",
-          "time": "5:00 PM PT",
-          "reasoning": "Same as Best Bets: Dimers, BetMGM and Sports Gambling Podcast all on UAPB. Playable at +42.5 or higher. Kalshi: No on 'Murray State wins by over 44.5', up to about 53¢.",
-          "sources": [
-            {"title": "Dimers: CBB best bets Dec 9", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-09-2026-ac"}
-          ]
-        },
-        {
-          "pick": "Michigan -4.5",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Michigan at Rutgers",
-          "time": "3:30 PM PT",
-          "reasoning": "Action Network and RotoWire take Michigan, pointing to its interior defense against Rutgers' weak two-point defense. Tony's Picks takes Rutgers +5.5, so it's a 2-1 split and a smaller stake. Playable to -5.5. Skip at -6. Kalshi: Yes on 'Michigan wins by over 4.5', up to about 52¢.",
-          "sources": [
-            {"title": "Action Network: 4 NCAAB best bets Dec 9", "url": "https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9"},
-            {"title": "RotoWire: CBB best bets Dec 9", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-wednesday-december-9-150631"}
-          ]
-        },
-        {
-          "pick": "BYU -5",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Utah State at BYU",
-          "time": "7:00 PM PT",
-          "reasoning": "Dimers gives BYU -5 a 57.8% chance, and Action Network's best-bets piece takes BYU -5.5. A different Action writer took Utah State +6, so it's a 2-1 split. Playable to -5.5. Skip at -6.5. Kalshi: Yes on 'BYU wins by over 4.5' or '5.5', up to about 52¢.",
-          "sources": [
-            {"title": "Dimers: CBB best bets Dec 9", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-09-2026-ac"},
-            {"title": "Action Network: 4 NCAAB best bets Dec 9", "url": "https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9"}
-          ]
-        },
-        {
-          "pick": "Michigan State -3.5 (Extra pick)",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Michigan State at Maryland",
-          "time": "5:30 PM PT",
-          "reasoning": "Single source: Action Network, which says it's playable to -8.5. Skip past -8.5. Kalshi: Yes on 'Michigan State wins by over 3.5', up to about 52¢.",
-          "sources": [
-            {"title": "Action Network: 4 NCAAB best bets Dec 9", "url": "https://www.actionnetwork.com/ncaab/college-basketball-picks-4-ncaab-best-bets-wednesday-december-9"}
-          ]
-        },
-        {
-          "pick": "North Alabama +5.5 (Extra pick)",
-          "market": "Spread",
-          "odds": "-109",
-          "units": 0.25,
-          "confidence": 2,
-          "event": "UT Martin vs. North Alabama",
-          "time": "4:30 PM PT",
-          "reasoning": "Single source: Dimers, which ranks it its second-biggest edge of the day (61%). Playable at +4.5 or higher. Skip below +4. Kalshi: No on 'UT Martin wins by over 5.5', up to about 52¢.",
-          "sources": [
-            {"title": "Dimers: best bets Dec 9", "url": "https://www.dimers.com/news/best-bets-12-09-2026-ac"}
-          ]
-        },
-        {
-          "pick": "NJIT +3 (Extra pick)",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "NJIT vs. New Haven",
+          "event": "Pacers at Wizards",
           "time": "4:00 PM PT",
-          "reasoning": "Single source: Dimers (60.7%). Playable at +1.5 or higher. Kalshi: No on 'New Haven wins by over 2.5', up to about 52¢.",
+          "reasoning": "SI takes Pacers -5.5, Action Network takes Pacers -4.5, and Dimers has Indiana winning 67.9% of the time. Washington lost four straight, three by 12+, before its upset of the Knicks. Playable to -6. Skip at -6.5 or worse. Kalshi: Yes on 'Pacers win by over 5.5' (or 4.5), up to about 52¢.",
           "sources": [
-            {"title": "Dimers: best bets Dec 9", "url": "https://www.dimers.com/news/best-bets-12-09-2026-ac"}
+            {"title": "SI: Pacers vs. Wizards Dec 10", "url": "https://www.si.com/betting/pacers-vs-wizards-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-10-2026"},
+            {"title": "Action Network: NBA best bets Dec 10", "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-76ers-vs-pistons-warriors-vs-nuggets-more-thursday-december-10"},
+            {"title": "Dimers: NBA best bets Dec 10", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-10-2026-ac"}
           ]
         },
         {
-          "pick": "Cal Baptist +14 (Extra pick)",
+          "pick": "Idaho State +1.5",
           "market": "Spread",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Cal Baptist at Utah",
+          "odds": "-105",
+          "units": 0.5,
+          "confidence": 3,
+          "event": "Cal State Fullerton at Idaho State",
           "time": "6:00 PM PT",
-          "reasoning": "Single source: Action Network, which says a low total plus a big spread favors the underdog. Playable at +13 or higher. Skip below +12.5. Kalshi: No on 'Utah wins by over 13.5', up to about 52¢.",
+          "reasoning": "RotoWire, Action Network (+2.5, play to the moneyline), VSiN's Adam Burke and Dimers all take Idaho State. Fullerton is on its first road trip since Nov. 22 and plays at BYU on Saturday. Playable at +1 or better, or the moneyline up to +110. Kalshi: No on 'Cal State Fullerton wins by over 1.5', up to about 53¢.",
           "sources": [
-            {"title": "Action Network: 3 market misreads Dec 9", "url": "https://www.actionnetwork.com/ncaab/college-basketball-predictions-picks-3-market-misreads-wednesday-december-9"}
-          ]
-        },
-        {
-          "pick": "New Hampshire +33.5 (Extra pick)",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "New Hampshire at Marquette",
-          "time": "Wed evening (check your app)",
-          "reasoning": "Single source: Tony's Picks' top play. UNH holds opponents to about 26% from three, and Marquette plays slowly. Playable at +31.5 or higher. Kalshi: No on 'Marquette wins by over 33.5', up to about 52¢.",
-          "sources": [
-            {"title": "Tony's Picks: Dec 9", "url": "https://www.tonyspicks.com/2026/12/09/december-9-college-basketball-picks/"}
-          ]
-        },
-        {
-          "pick": "Coastal Carolina +6.5 (Extra pick)",
-          "market": "Spread",
-          "odds": "-109",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Coastal Carolina at East Carolina",
-          "time": "4:00 PM PT",
-          "reasoning": "Single source: Dimers (57.7%). Playable at +6 or higher. Skip below +5.5. Kalshi: No on 'East Carolina wins by over 6.5', up to about 52¢.",
-          "sources": [
-            {"title": "Dimers: best bets Dec 9", "url": "https://www.dimers.com/news/best-bets-12-09-2026-ac"}
+            {"title": "RotoWire: CBB best bets Dec 10", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-thursday-december-10-150763"},
+            {"title": "Action Network: 3 NCAAB best bets Dec 10", "url": "https://www.actionnetwork.com/ncaab/college-basketball-picks-3-ncaab-best-bets-thursday-december-10"},
+            {"title": "VSiN: Adam Burke CBB picks Dec 10", "url": "https://vsin.com/college-basketball/college-basketball-picks-for-thursday-december-10-from-adam-burke/"}
           ]
         }
       ],
       "parlay": [],
-      "props": []
+      "props": [
+        {
+          "pick": "Kelly Oubre Jr. OVER 12.5 points",
+          "market": "Player points",
+          "odds": "-110",
+          "units": 0.5,
+          "confidence": 3,
+          "event": "Pacers at Wizards",
+          "time": "4:00 PM PT",
+          "reasoning": "SI and DraftKings Network both pick Oubre over 12.5, and Dimers lists him among its best props. DK notes he's gone over in 9 of his last 10 (15.9 average). Playable to 13.5. Skip at 14.5. Kalshi: Yes on 'Oubre 13+ points', up to about 55¢.",
+          "sources": [
+            {"title": "SI: Pacers vs. Wizards Dec 10", "url": "https://www.si.com/betting/pacers-vs-wizards-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-10-2026"},
+            {"title": "DraftKings Network: NBA trends Dec 10", "url": "https://dknetwork.draftkings.com/2026/12/10/nba-public-betting-trends-thursday-december-10/"},
+            {"title": "Dimers: NBA props Dec 10", "url": "https://www.dimers.com/nba/news/nba-player-props-12-10-2026-ac"}
+          ]
+        }
+      ]
     },
     {
       "id": "football",
       "label": "Football",
       "icon": "🏈",
-      "slate": "No NFL until Thursday Night Football tomorrow.",
-      "straight": [],
+      "slate": "TNF: Vikings (9-3) at Patriots (7-5), 5:15 PM PT, Prime Video. Line has moved from Vikings -6 to -4.5.",
+      "straight": [
+        {
+          "pick": "New England Patriots +4.5",
+          "market": "Spread",
+          "odds": "-105",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Vikings at Patriots (TNF)",
+          "time": "5:15 PM PT",
+          "reasoning": "WagerTalk takes Patriots +4.5 (projects 24-23), and PrizePicks' breakdown highlights DeVito's strong last two games and Minnesota losing pass rusher Van Ginkel. Covers' early lean was Vikings -5.5, so it's a 2-1 split and a small stake. Playable at +4 or better. Skip at +3.5. Kalshi: No on 'Vikings win by over 4.5', up to about 52¢.",
+          "sources": [
+            {"title": "WagerTalk: Vikings vs. Patriots Dec 10", "url": "https://www.wagertalk.com/news/nfl/vikings-vs-patriots-predictions-picks-and-odds-december-10-2026/"},
+            {"title": "PrizePicks: Vikings vs. Patriots TNF", "url": "https://www.prizepicks.com/playbook-article/vikings-vs-patriots-prediction-spread-nfl-picks-thursday-night-football"}
+          ]
+        }
+      ],
+      "parlay": [],
+      "props": [
+        {
+          "pick": "Tommy DeVito OVER 179.5 passing yards (Extra pick)",
+          "market": "Player passing yards",
+          "odds": "-114",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Vikings at Patriots (TNF)",
+          "time": "5:15 PM PT",
+          "reasoning": "Single source: VSiN's lean, with its projection at about 190 yards. Playable to 184.5. Skip at 189.5.",
+          "sources": [
+            {"title": "VSiN: Vikings vs. Patriots TNF", "url": "https://vsin.com/nfl/vikings-vs-patriots-predictions-week-14-thursday-night-football-odds-picks-and-player-props/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basketball",
+      "label": "NBA",
+      "icon": "🏀",
+      "slate": "13 games. Sources split on Nuggets-Warriors (skipped).",
+      "straight": [
+        {
+          "pick": "Indiana Pacers -5.5",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.5,
+          "confidence": 3,
+          "event": "Pacers at Wizards",
+          "time": "4:00 PM PT",
+          "reasoning": "Same as Best Bets: SI, Action Network and Dimers all on Indiana. Playable to -6. Kalshi: Yes on 'Pacers win by over 5.5', up to about 52¢.",
+          "sources": [
+            {"title": "SI: Pacers vs. Wizards Dec 10", "url": "https://www.si.com/betting/pacers-vs-wizards-prediction-odds-and-best-nba-prop-bets-for-thursday-dec-10-2026"}
+          ]
+        },
+        {
+          "pick": "Brooklyn Nets moneyline (Extra pick)",
+          "market": "Moneyline",
+          "odds": "-108",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Pelicans at Nets",
+          "time": "4:30 PM PT",
+          "reasoning": "Single source: Dimers, which has the Nets ML as its second-best NBA play (56.4%) and also likes Nets -1.5. Playable to -125. Kalshi: Yes on 'Nets win', up to about 54¢.",
+          "sources": [
+            {"title": "Dimers: NBA best bets Dec 10", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-10-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Chicago Bulls +7.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "-102",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Bulls at Magic",
+          "time": "4:00 PM PT",
+          "reasoning": "Single source: Dimers (54.4%). Playable at +7 or better. Kalshi: No on 'Magic win by over 7.5', up to about 52¢.",
+          "sources": [
+            {"title": "Dimers: NBA best bets Dec 10", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-10-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Toronto Raptors -6.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "-115",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Raptors at Bucks",
+          "time": "5:00 PM PT",
+          "reasoning": "Single source: BettingPros' top play. Toronto has been much better lately. Playable to -7. Skip at -7.5. Kalshi: Yes on 'Raptors win by over 6.5', up to about 52¢.",
+          "sources": [
+            {"title": "BettingPros: NBA picks Dec 10", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-thursday-12-10-2026/"}
+          ]
+        },
+        {
+          "pick": "Portland Trail Blazers +1.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Trail Blazers at Mavericks",
+          "time": "5:00 PM PT",
+          "reasoning": "Single source: DraftKings Network. Portland has 96% of the spread handle on 50% of bets, ranks 6th in defensive rating, and Dallas has lost three straight. Playable at pick'em or better. Kalshi: Yes on 'Trail Blazers win', up to about 50¢.",
+          "sources": [
+            {"title": "DraftKings Network: NBA trends Dec 10", "url": "https://dknetwork.draftkings.com/2026/12/10/nba-public-betting-trends-thursday-december-10/"}
+          ]
+        },
+        {
+          "pick": "Jazz-Lakers UNDER 222.5 (Extra pick)",
+          "market": "Game total",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Jazz at Lakers",
+          "time": "7:00 PM PT",
+          "reasoning": "Single source: DraftKings Network. The Under has 100% of the handle on 80% of bets, and Utah is 8-16 to the Over. Playable down to 220.5. Kalshi: No on 'Over 222.5 total points', up to about 52¢.",
+          "sources": [
+            {"title": "DraftKings Network: NBA trends Dec 10", "url": "https://dknetwork.draftkings.com/2026/12/10/nba-public-betting-trends-thursday-december-10/"}
+          ]
+        }
+      ],
+      "parlay": [],
+      "props": [
+        {
+          "pick": "Kelly Oubre Jr. OVER 12.5 points",
+          "market": "Player points",
+          "odds": "-110",
+          "units": 0.5,
+          "confidence": 3,
+          "event": "Pacers at Wizards",
+          "time": "4:00 PM PT",
+          "reasoning": "Same as Best Bets: SI, DraftKings Network and Dimers. Playable to 13.5.",
+          "sources": [
+            {"title": "DraftKings Network: NBA trends Dec 10", "url": "https://dknetwork.draftkings.com/2026/12/10/nba-public-betting-trends-thursday-december-10/"}
+          ]
+        },
+        {
+          "pick": "Scottie Barnes OVER 26.5 points (Extra pick)",
+          "market": "Player points",
+          "odds": "-115",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Raptors at Bucks",
+          "time": "5:00 PM PT",
+          "reasoning": "Single source: BettingPros. Barnes is one of the hottest players in the league (54 on Monday). Playable to 27.5. Skip at 28.5.",
+          "sources": [
+            {"title": "BettingPros: NBA picks Dec 10", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-thursday-12-10-2026/"}
+          ]
+        },
+        {
+          "pick": "Shai Gilgeous-Alexander OVER 36.5 points + assists (Extra pick)",
+          "market": "Player points + assists",
+          "odds": "-125",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Thunder at Suns",
+          "time": "6:00 PM PT",
+          "reasoning": "Single source: Predictem's top prop. He's averaging 40.4 points + assists over his last 10 and hit in 9 of 10. Playable to 37.5.",
+          "sources": [
+            {"title": "Predictem: NBA props Dec 10", "url": "https://www.predictem.com/nba/thursday-nba-player-props-predictions-8-picks-for-dec-10/"}
+          ]
+        },
+        {
+          "pick": "Coby White OVER 19.5 points (Extra pick)",
+          "market": "Player points",
+          "odds": "-102",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Bulls at Magic",
+          "time": "4:00 PM PT",
+          "reasoning": "Single source: Action Network. Playable to 20.5. Skip at 21.5.",
+          "sources": [
+            {"title": "Action Network: NBA best bets Dec 10", "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-76ers-vs-pistons-warriors-vs-nuggets-more-thursday-december-10"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cbb",
+      "label": "College Hoops",
+      "icon": "🎓",
+      "slate": "Iowa State at Iowa (Cy-Hawk) headlines a lighter Thursday card.",
+      "straight": [
+        {
+          "pick": "Idaho State +1.5",
+          "market": "Spread",
+          "odds": "-105",
+          "units": 0.5,
+          "confidence": 3,
+          "event": "Cal State Fullerton at Idaho State",
+          "time": "6:00 PM PT",
+          "reasoning": "Same as Best Bets: RotoWire, Action Network, VSiN and Dimers all on Idaho State. Playable at +1 or the moneyline to +110. Kalshi: No on 'Fullerton wins by over 1.5', up to about 53¢.",
+          "sources": [
+            {"title": "Dimers: best bets Dec 10", "url": "https://www.dimers.com/news/best-bets-12-10-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Iowa +1.5",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.5,
+          "confidence": 2,
+          "event": "Iowa State at Iowa",
+          "time": "4:00 PM PT",
+          "reasoning": "RotoWire, Dimers and Sports Gambling Podcast take Iowa, citing Iowa State's 1-3 record away from home. Action Network takes Iowa State -1.5, so it's 3-1 with a dissent; confidence stays at 2. Playable at pick'em or better. Skip if Iowa becomes a 2+ point favorite. Kalshi: No on 'Iowa State wins by over 1.5', up to about 52¢.",
+          "sources": [
+            {"title": "RotoWire: CBB best bets Dec 10", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-thursday-december-10-150763"},
+            {"title": "Dimers: CBB best bets Dec 10", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-10-2026-ac"},
+            {"title": "Sports Gambling Podcast: Ep. 1306", "url": "https://www.sportsgamblingpodcast.com/2026/12/10/college-basketball-picks-for-december-10th-ncaa-basketball-banter-best-bets-ep-1306/"}
+          ]
+        },
+        {
+          "pick": "Maryland-Eastern Shore +35.5",
+          "market": "Spread",
+          "odds": "-104",
+          "units": 0.5,
+          "confidence": 3,
+          "event": "Maryland-Eastern Shore at Virginia Tech",
+          "time": "4:00 PM PT",
+          "reasoning": "Dimers' top play of the day and Tony's Picks' top play (+36.5). Huge spreads are volatile because benches play late. Playable at +34 or higher. Skip below +33. Kalshi: No on 'Virginia Tech wins by over 35.5', up to about 53¢.",
+          "sources": [
+            {"title": "Dimers: best bets Dec 10", "url": "https://www.dimers.com/news/best-bets-12-10-2026-ac"},
+            {"title": "Tony's Picks: Dec 10", "url": "https://www.tonyspicks.com/2026/12/10/december-10-college-basketball-picks/"}
+          ]
+        },
+        {
+          "pick": "Austin Peay -6.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Air Force at Austin Peay",
+          "time": "5:00 PM PT",
+          "reasoning": "Single source: Action Network. Playable to -7. Skip at -8. Kalshi: Yes on 'Austin Peay wins by over 6.5', up to about 52¢.",
+          "sources": [
+            {"title": "Action Network: 3 NCAAB best bets Dec 10", "url": "https://www.actionnetwork.com/ncaab/college-basketball-picks-3-ncaab-best-bets-thursday-december-10"}
+          ]
+        },
+        {
+          "pick": "McNeese -11.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Southern Miss at McNeese",
+          "time": "Thu evening (check your app)",
+          "reasoning": "Single source: Sports Gambling Podcast's best bet. Playable to -12. Skip at -13. Kalshi: Yes on 'McNeese wins by over 11.5', up to about 52¢.",
+          "sources": [
+            {"title": "Sports Gambling Podcast: CBB Dec 10", "url": "https://www.sportsgamblingpodcast.com/2026/12/09/college-basketball-preview-picks-and-best-bets-for-december-10-2/"}
+          ]
+        },
+        {
+          "pick": "Bryant-Fordham UNDER 138.5 (Extra pick)",
+          "market": "Game total",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Bryant at Fordham",
+          "time": "Thu afternoon (check your app)",
+          "reasoning": "Single source: VSiN's Adam Burke. Playable down to 137. Kalshi: No on 'Over 138.5 total points', up to about 52¢.",
+          "sources": [
+            {"title": "VSiN: Adam Burke CBB picks Dec 10", "url": "https://vsin.com/college-basketball/college-basketball-picks-for-thursday-december-10-from-adam-burke/"}
+          ]
+        }
+      ],
       "parlay": [],
       "props": []
     },
