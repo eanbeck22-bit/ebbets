@@ -1,199 +1,42 @@
 {
-  "date": "2026-12-11",
-  "updated": "Friday, Dec 11, 2026, 11:00 AM PT",
-  "headline": "NBA Cup final night (Spurs vs. Celtics, 5:00 PM PT) plus Wichita State at Kansas State and Tennessee at Purdue.",
+  "date": "2026-12-12",
+  "updated": "Saturday, Dec 12, 2026, 10:45 AM PT",
+  "headline": "Army-Navy at noon PT, an 8-game NBA slate and a huge college hoops Saturday. Smaller board after a bad Friday.",
   "record": {
-    "label": "Last board (Thu 12/10)",
-    "wins": 10,
-    "losses": 8,
+    "label": "Last board (Fri 12/11)",
+    "wins": 1,
+    "losses": 6,
     "pushes": 0,
-    "pending": 3,
-    "units": -0.22,
-    "note": "Basically even. Wins: Oubre over 12.5 (he had 14, counted twice), Raptors -6.5 (won by 11), Barnes over 26.5 (27), Nets ML (won in OT), Bulls +7.5 (won outright), Coby White over 19.5 (21; he plays for Charlotte now, so the board listed the wrong game, but the bet won), Patriots +4.5 (lost 10-9), UMES +35.5 (lost by 32), and Bryant-Fordham under 138.5 (137). Losses: the Wizards beat the Pacers 106-105 (counted twice), Fullerton crushed Idaho State 81-51 (counted twice), Iowa State won by 12, Dallas routed Portland, Jazz-Lakers went over, and DeVito threw for 163. SGA, Austin Peay and McNeese couldn't be confirmed. The board is down about 7.5 units since Oct 2."
+    "pending": 4,
+    "units": -2.52,
+    "note": "Rough night. Kansas State upset Wichita State 75-69 (counted twice), San Diego State beat Montana State by 21 (counted twice), Grand Canyon beat Memphis in OT, and the Cup final went way under: the Celtics won it 94-84. The only win was Tennessee-Purdue over 136 (Purdue won 90-63). Pritchard, Denver, NC State and South Carolina State couldn't be confirmed. The board is down about 10 units since Oct 2. Picks that several sources agreed on have lost four of the last five nights, so today's stakes are smaller."
   },
   "notes": [
-    "The NBA Cup final is the only NBA game tonight. Sources split on the side, so the only play is the total.",
-    "No NFL tonight. Week 14 continues Sunday.",
-    "Extra picks come from a single source at 0.25u. Treat them as lean plays, not locks.",
-    "The season is still in the red. Keep stakes small; sitting out is always fine."
+    "Source agreement hasn't shown a real edge lately, so every play today is 0.25u except one.",
+    "Army-Navy books disagree on who's favored (some have Navy -2.5, others Army -1.5), so the pick is the Navy moneyline.",
+    "No NFL today. Week 14 continues Sunday.",
+    "Extra picks come from a single source at 0.25u. Sitting out is always fine."
   ],
   "sections": [
     {
       "id": "best",
       "label": "Best Bets",
       "icon": "⭐",
-      "slate": "Two college plays where three or more sources agree with none opposed.",
+      "slate": "One play where three sources agree with none opposed.",
       "straight": [
         {
-          "pick": "Wichita State -6.5",
-          "market": "Spread",
-          "odds": "-115",
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Wichita State at Kansas State",
-          "time": "5:30 PM PT",
-          "reasoning": "Dimers' strongest play of the day (59.8%), Action Network (-7.5, play to -8.5), and two separate Sports Gambling Podcast picks all take Wichita State. Playable to -8. Skip at -9. Kalshi: Yes on 'Wichita State wins by over 6.5', up to about 54¢.",
-          "sources": [
-            {"title": "Dimers: CBB best bets Dec 11", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-11-2026-ac"},
-            {"title": "Action Network: 4 NCAAB picks Dec 11", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11"},
-            {"title": "Sports Gambling Podcast: CBB Dec 11", "url": "https://www.sportsgamblingpodcast.com/2026/12/10/college-basketball-preview-picks-and-best-bets-for-december-11-2/"}
-          ]
-        },
-        {
-          "pick": "Montana State +14.5",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Montana State at San Diego State",
-          "time": "Fri evening (check your app)",
-          "reasoning": "Sports Gambling Podcast, BetMGM's columnist ('too many points in a B-side game') and Tony's Picks' Jevon Jones all back Montana State, which takes good care of the ball. Playable at +13 or higher. Skip below +12.5. Kalshi: No on 'San Diego State wins by over 14.5', up to about 52¢.",
-          "sources": [
-            {"title": "Sports Gambling Podcast: CBB Dec 11", "url": "https://www.sportsgamblingpodcast.com/2026/12/10/college-basketball-preview-picks-and-best-bets-for-december-11-2/"},
-            {"title": "BetMGM: CBB predictions Dec 11", "url": "http://sports.betmgm.com/en/blog/ncaab/best-college-basketball-bets-today-dec-11-2026-cbbtck-bm06/"},
-            {"title": "Tony's Picks: Jevon Jones Dec 11", "url": "https://www.tonyspicks.com/2026/12/10/college-basketball-best-bets-jevon-jones-12-11-26/"}
-          ]
-        }
-      ],
-      "parlay": [],
-      "props": []
-    },
-    {
-      "id": "basketball",
-      "label": "NBA",
-      "icon": "🏀",
-      "slate": "NBA Cup final only: Spurs (-1.5) vs. Celtics at Hinkle Fieldhouse, 5:00 PM PT. Wembanyama (knee) and Harper (ankle) are questionable; Keldon Johnson is out. Sources split 4-3 on the side, so no spread pick.",
-      "straight": [
-        {
-          "pick": "Spurs-Celtics OVER 213.5",
-          "market": "Game total",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Spurs vs. Celtics (NBA Cup final, Indianapolis)",
-          "time": "5:00 PM PT",
-          "reasoning": "TheSpread and OddsCrowd both take the Over, noting 19 of 25 Spurs games have gone over this number, and Tony's Picks' projections land above 211.5. Sportsbook Review takes the Under, citing two top-four defenses, so it's 3-1 and a small stake. If Wembanyama is ruled out, the total could drop; re-check before betting. Playable to 214.5. Skip at 215.5. Kalshi: Yes on 'Over 213.5 total points', up to about 52¢.",
-          "sources": [
-            {"title": "TheSpread: Spurs vs. Celtics", "url": "https://www.thespread.com/nba-articles/spurs-vs-celtics-prediction-picks-odds-december-11-2026/"},
-            {"title": "OddsCrowd: Spurs vs. Celtics", "url": "https://oddscrowd.com/insight/Spurs-vs-Celtics-Prediction-NBA-Cup-Final-Odds-and-Best-Bets-1211"},
-            {"title": "Tony's Picks: Spurs vs. Celtics", "url": "https://www.tonyspicks.com/2026/12/10/spurs-vs-celtics-picks-odds-nba-cup-final-dec-11/"}
-          ]
-        }
-      ],
-      "parlay": [],
-      "props": [
-        {
-          "pick": "Payton Pritchard OVER 13.5 points (Extra pick)",
-          "market": "Player points",
-          "odds": "-113",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Spurs vs. Celtics (NBA Cup final)",
-          "time": "5:00 PM PT",
-          "reasoning": "Single source: OddsCrowd, which expects Pritchard to score off the bench against a thinned-out Spurs rotation. Playable to 14.5. Skip at 15.5.",
-          "sources": [
-            {"title": "OddsCrowd: Spurs vs. Celtics", "url": "https://oddscrowd.com/insight/Spurs-vs-Celtics-Prediction-NBA-Cup-Final-Odds-and-Best-Bets-1211"}
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cbb",
-      "label": "College Hoops",
-      "icon": "🎓",
-      "slate": "Tennessee at Purdue headlines. Sources split on that side and on Wyoming-Colorado State, so both are skipped.",
-      "straight": [
-        {
-          "pick": "Wichita State -6.5",
-          "market": "Spread",
-          "odds": "-115",
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Wichita State at Kansas State",
-          "time": "5:30 PM PT",
-          "reasoning": "Same as Best Bets: Dimers, Action Network and Sports Gambling Podcast. Playable to -8. Kalshi: Yes on 'Wichita State wins by over 6.5', up to about 54¢.",
-          "sources": [
-            {"title": "Dimers: best bets Dec 11", "url": "https://www.dimers.com/news/best-bets-12-11-2026-ac"}
-          ]
-        },
-        {
-          "pick": "Montana State +14.5",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.5,
-          "confidence": 3,
-          "event": "Montana State at San Diego State",
-          "time": "Fri evening (check your app)",
-          "reasoning": "Same as Best Bets: Sports Gambling Podcast, BetMGM and Tony's Picks. Playable at +13 or higher. Kalshi: No on 'San Diego State wins by over 14.5', up to about 52¢.",
-          "sources": [
-            {"title": "BetMGM: CBB predictions Dec 11", "url": "http://sports.betmgm.com/en/blog/ncaab/best-college-basketball-bets-today-dec-11-2026-cbbtck-bm06/"}
-          ]
-        },
-        {
-          "pick": "Memphis moneyline",
+          "pick": "Washington Wizards moneyline",
           "market": "Moneyline",
-          "odds": "-125",
+          "odds": "-105",
           "units": 0.5,
           "confidence": 3,
-          "event": "Grand Canyon at Memphis",
-          "time": "5:00 PM PT",
-          "reasoning": "Action Network (Memphis ML -125, play to -1.5) and RotoWire (Memphis -1.5) both take Memphis, with no source opposed. Playable to -140 on the moneyline or -2 on the spread. Kalshi: Yes on 'Memphis wins', up to about 57¢.",
-          "sources": [
-            {"title": "Action Network: 4 NCAAB picks Dec 11", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11"},
-            {"title": "RotoWire: CBB best bets Dec 11", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-day-month-date-151043"}
-          ]
-        },
-        {
-          "pick": "Denver +2.5",
-          "market": "Spread",
-          "odds": "-105",
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Denver at UTSA",
-          "time": "Fri (check your app)",
-          "reasoning": "Dimers and Tony's Picks' Jevon Jones ('grab the points and sprinkle the moneyline') both take Denver. Smaller stake because it's a low-major game with thin information. Playable at +1.5 or higher. Kalshi: No on 'UTSA wins by over 2.5', up to about 52¢.",
-          "sources": [
-            {"title": "Dimers: best bets Dec 11", "url": "https://www.dimers.com/news/best-bets-12-11-2026-ac"},
-            {"title": "Tony's Picks: Jevon Jones Dec 11", "url": "https://www.tonyspicks.com/2026/12/10/college-basketball-best-bets-jevon-jones-12-11-26/"}
-          ]
-        },
-        {
-          "pick": "Tennessee-Purdue OVER 136 (Extra pick)",
-          "market": "Game total",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Tennessee at Purdue",
-          "time": "5:00 PM PT",
-          "reasoning": "Single source: Action Network. Playable to 137.5. Skip at 138.5. Kalshi: Yes on 'Over 136.5 total points', up to about 52¢.",
-          "sources": [
-            {"title": "Action Network: 4 NCAAB picks Dec 11", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11"}
-          ]
-        },
-        {
-          "pick": "NC State -24.5 (Extra pick)",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "UNC Greensboro at NC State",
+          "event": "Hornets at Wizards",
           "time": "4:00 PM PT",
-          "reasoning": "Single source: Action Network, which expects NC State to score 90+ at home. Playable to -25.5. Skip at -26.5. Kalshi: Yes on 'NC State wins by over 24.5', up to about 52¢.",
+          "reasoning": "Dimers' strongest NBA play (Wizards -1.5, 56.2%), Sports Gambling Podcast (Wizards +1.5; his line is Washington -4.5 with Charlotte missing Knueppel) and SportsMole (Wizards -1.5) all back Washington, which just beat Indiana. The line has flipped from Wizards +1.5 to -1.5, so the moneyline is the cleanest bet. Playable to -125. Skip at -130. Kalshi: Yes on 'Wizards win', up to about 55¢.",
           "sources": [
-            {"title": "Action Network: 4 NCAAB picks Dec 11", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-friday-december-11"}
-          ]
-        },
-        {
-          "pick": "South Carolina State +9 (Extra pick)",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "South Carolina State at Northern Kentucky",
-          "time": "Fri (check your app)",
-          "reasoning": "Single source: VSiN's Adam Burke, who calls it the only gettable game on SC State's road trip. Playable at +8 or higher. Kalshi: No on 'Northern Kentucky wins by over 8.5', up to about 52¢.",
-          "sources": [
-            {"title": "VSiN: Adam Burke CBB picks Dec 11", "url": "https://vsin.com/college-basketball/college-basketball-picks-for-friday-december-11-from-adam-burke/"}
+            {"title": "Dimers: NBA best bets Dec 12", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-12-2026-ac"},
+            {"title": "Sports Gambling Podcast: NBA Dec 12", "url": "https://www.sportsgamblingpodcast.com/2026/12/11/nba-picks-preview-predictions-for-saturday-dec-12th/"},
+            {"title": "SportsMole: NBA picks Dec 12", "url": "https://www.sportsmole.co.uk/basketball/miami-heat/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--12-december-2026_611065.html"}
           ]
         }
       ],
@@ -204,10 +47,247 @@
       "id": "football",
       "label": "Football",
       "icon": "🏈",
-      "slate": "No NFL tonight. Week 14 continues Sunday.",
-      "straight": [],
+      "slate": "Army vs. Navy, 12:00 PM PT on CBS from MetLife Stadium. No NFL today.",
+      "straight": [
+        {
+          "pick": "Navy moneyline",
+          "market": "Moneyline",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Army vs. Navy (MetLife Stadium)",
+          "time": "12:00 PM PT",
+          "reasoning": "Covers (Navy -1.5), numberFire (Navy wins 70.1%), TheRx (Navy -2.5) and Dimers all lean Navy. ClutchPoints takes Army +2.5, so there's a dissent and the stake is small. Books disagree on the favorite, so the moneyline works whichever way your app lists it. Playable to -125. Skip at -130. Kalshi: Yes on 'Navy wins', up to about 55¢.",
+          "sources": [
+            {"title": "Covers: Army vs. Navy", "url": "https://www.covers.com/ncaaf/army-vs-navy-prediction-picks-odds-early-leans-week-15-2026"},
+            {"title": "FanDuel Research: Navy vs. Army", "url": "https://www.fanduel.com/research/navy-vs-army-college-football-odds-picks-best-bets-for-12-12-2026"},
+            {"title": "TheRx: Navy vs. Army", "url": "https://www.therx.com/college-football/navy-vs-army-prediction-college-football-picks-2026/56995/"}
+          ]
+        }
+      ],
       "parlay": [],
       "props": []
+    },
+    {
+      "id": "basketball",
+      "label": "NBA",
+      "icon": "🏀",
+      "slate": "8 games. Sources split on the Knicks-Heat total, so it's skipped.",
+      "straight": [
+        {
+          "pick": "Washington Wizards moneyline",
+          "market": "Moneyline",
+          "odds": "-105",
+          "units": 0.5,
+          "confidence": 3,
+          "event": "Hornets at Wizards",
+          "time": "4:00 PM PT",
+          "reasoning": "Same as Best Bets: Dimers, Sports Gambling Podcast and SportsMole. Playable to -125. Kalshi: Yes on 'Wizards win', up to about 55¢.",
+          "sources": [
+            {"title": "Dimers: NBA best bets Dec 12", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-12-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Milwaukee Bucks +8.5",
+          "market": "Spread",
+          "odds": "-106",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Bucks at Grizzlies",
+          "time": "2:00 PM PT",
+          "reasoning": "Action Network and BettingPros both take Milwaukee, saying a depleted Memphis offense (28th over its last 10 games) can't pull away. SportsMole has Memphis -9.5, so it's 2-1. Playable at +8 or higher. Skip below +7.5. Kalshi: No on 'Grizzlies win by over 8.5', up to about 52¢.",
+          "sources": [
+            {"title": "Action Network: NBA best bets Dec 12", "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-heat-vs-knicks-blazers-vs-hawks-more-saturday-december-12"},
+            {"title": "BettingPros: NBA picks Dec 12", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-saturday-12-12-2026/"}
+          ]
+        },
+        {
+          "pick": "Minnesota Timberwolves moneyline",
+          "market": "Moneyline",
+          "odds": "-117",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Timberwolves at Suns",
+          "time": "6:00 PM PT",
+          "reasoning": "Dimers (second-best NBA play) and SportsMole (Wolves -2.5) both back Minnesota. Playable to -130. Kalshi: Yes on 'Timberwolves win', up to about 56¢.",
+          "sources": [
+            {"title": "Dimers: NBA best bets Dec 12", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-12-2026-ac"},
+            {"title": "SportsMole: NBA picks Dec 12", "url": "https://www.sportsmole.co.uk/basketball/miami-heat/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--12-december-2026_611065.html"}
+          ]
+        },
+        {
+          "pick": "Utah Jazz +6.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "-112",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Nuggets at Jazz",
+          "time": "6:30 PM PT",
+          "reasoning": "Single source: Sports Gambling Podcast, whose line is Utah -2.5. SportsMole has Denver -5.5, so treat this as a lean only. Playable at +5.5 or higher. Kalshi: No on 'Nuggets win by over 6.5', up to about 52¢.",
+          "sources": [
+            {"title": "Sports Gambling Podcast: NBA Dec 12", "url": "https://www.sportsgamblingpodcast.com/2026/12/11/nba-picks-preview-predictions-for-saturday-dec-12th/"}
+          ]
+        },
+        {
+          "pick": "Atlanta Hawks +1.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Hawks at Trail Blazers",
+          "time": "7:00 PM PT",
+          "reasoning": "Single source: Action Network, which sees blowout upside if Atlanta wins the turnover battle. Playable at pick'em or better. Kalshi: Yes on 'Hawks win', up to about 50¢.",
+          "sources": [
+            {"title": "Action Network: NBA best bets Dec 12", "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-heat-vs-knicks-blazers-vs-hawks-more-saturday-december-12"}
+          ]
+        }
+      ],
+      "parlay": [],
+      "props": [
+        {
+          "pick": "Stephen Curry OVER 4.5 threes",
+          "market": "Player threes made",
+          "odds": "+100",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Warriors at Cavaliers",
+          "time": "5:00 PM PT",
+          "reasoning": "RotoWire and Predictem both pick it. He's averaging 5.3 threes over his last 10 and went over in 7 of them. Playable to -120. Skip at 5.5.",
+          "sources": [
+            {"title": "RotoWire: NBA best bets Dec 12", "url": "https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-saturday-dec-12-151227"},
+            {"title": "Predictem: NBA props Dec 12", "url": "https://www.predictem.com/nba/nba-player-props-today-saturday-best-bets-for-dec-12/"}
+          ]
+        },
+        {
+          "pick": "VJ Edgecombe OVER 3.5 assists (Extra pick)",
+          "market": "Player assists",
+          "odds": "-145",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Magic at 76ers",
+          "time": "4:30 PM PT",
+          "reasoning": "Single source: Predictem. He's averaging 5.7 assists over his last 10 (over in 9 of 10), with more ball-handling while Jaylen Brown is out. Playable to -150.",
+          "sources": [
+            {"title": "Predictem: NBA props Dec 12", "url": "https://www.predictem.com/nba/nba-player-props-today-saturday-best-bets-for-dec-12/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cbb",
+      "label": "College Hoops",
+      "icon": "🎓",
+      "slate": "Kansas at UConn, Louisville at Kentucky and Gonzaga at Creighton are all split among sources, so all three are skipped.",
+      "straight": [
+        {
+          "pick": "Villanova -4.5",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Wisconsin at Villanova",
+          "time": "Sat (check your app)",
+          "reasoning": "Sports Gambling Podcast's written preview takes Villanova -4.5 (a back-court edge), and Covers' model gives Villanova a 66% win chance. One of the podcast hosts took Wisconsin +4.5, so it's 2-1. Playable to -5. Skip at -6. Kalshi: Yes on 'Villanova wins by over 4.5', up to about 52¢.",
+          "sources": [
+            {"title": "Sports Gambling Podcast: CBB Dec 12", "url": "https://www.sportsgamblingpodcast.com/2026/12/12/college-basketball-preview-picks-and-best-bets-for-december-12-2/"},
+            {"title": "Covers: CBB moneyline picks Dec 12", "url": "https://www.covers.com/ncaab/moneyline-predictions-picks-dec-12-2026"}
+          ]
+        },
+        {
+          "pick": "Norfolk State +5.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Hampton vs. Norfolk State",
+          "time": "Sat (check your app)",
+          "reasoning": "Single outlet: all three Sports Gambling Podcast hosts took it, plus a small moneyline play at +201. Playable at +4.5 or higher. Kalshi: No on 'Hampton wins by over 5.5', up to about 52¢.",
+          "sources": [
+            {"title": "Sports Gambling Podcast: Ep. 1312", "url": "https://www.sportsgamblingpodcast.com/2026/12/12/college-basketball-picks-for-december-12th-ncaa-basketball-banter-best-bets-ep-1312/"}
+          ]
+        },
+        {
+          "pick": "Purdue Fort Wayne +7.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Purdue Fort Wayne at Buffalo",
+          "time": "Sat (check your app)",
+          "reasoning": "Single outlet: all three Sports Gambling Podcast hosts took it. Playable at +6.5 or higher. Kalshi: No on 'Buffalo wins by over 7.5', up to about 52¢.",
+          "sources": [
+            {"title": "Sports Gambling Podcast: Ep. 1312", "url": "https://www.sportsgamblingpodcast.com/2026/12/12/college-basketball-picks-for-december-12th-ncaa-basketball-banter-best-bets-ep-1312/"}
+          ]
+        },
+        {
+          "pick": "Santa Clara +3.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Santa Clara at Murray State",
+          "time": "8:59 PM PT",
+          "reasoning": "Single source: Action Network's model, which calls it close to a pick'em with Murray State crossing time zones. Playable at +2.5 or higher. Kalshi: No on 'Murray State wins by over 3.5', up to about 52¢.",
+          "sources": [
+            {"title": "Action Network: 6 NCAAB picks Dec 12", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-6-ncaab-picks-saturday-december-12"}
+          ]
+        },
+        {
+          "pick": "FIU +24 (Extra pick)",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "FIU at Xavier",
+          "time": "Sat (check your app)",
+          "reasoning": "Single source: VSiN's Adam Burke, citing FIU's two-point shooting and transition game. Playable at +22.5 or higher. Kalshi: No on 'Xavier wins by over 23.5', up to about 52¢.",
+          "sources": [
+            {"title": "VSiN: Adam Burke CBB picks Dec 12", "url": "https://vsin.com/college-basketball/college-basketball-picks-for-saturday-december-12-from-adam-burke/"}
+          ]
+        },
+        {
+          "pick": "Clemson-TCU UNDER 145.5 (Extra pick)",
+          "market": "Game total",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Clemson at TCU",
+          "time": "1:30 PM PT",
+          "reasoning": "Single source: Action Network. Playable down to 144. Kalshi: No on 'Over 145.5 total points', up to about 52¢.",
+          "sources": [
+            {"title": "Action Network: 6 NCAAB picks Dec 12", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-6-ncaab-picks-saturday-december-12"}
+          ]
+        },
+        {
+          "pick": "Rhode Island -4.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "+108",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Rhode Island vs. Tulane",
+          "time": "Sat (check your app)",
+          "reasoning": "Single source: Dimers' top all-sports play of the day. Playable to -5 at even money or better. Kalshi: Yes on 'Rhode Island wins by over 4.5', up to about 50¢.",
+          "sources": [
+            {"title": "Dimers: best bets Dec 12", "url": "https://www.dimers.com/news/best-bets-12-12-2026-ac"}
+          ]
+        }
+      ],
+      "parlay": [],
+      "props": [
+        {
+          "pick": "Tounde Yessoufou OVER 14.5 points (Extra pick)",
+          "market": "Player points",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "St. John's vs. Alabama",
+          "time": "Sat (check your app)",
+          "reasoning": "Single source: Dimers' best college player prop of the day (12.3% edge). Playable to 15.5.",
+          "sources": [
+            {"title": "Dimers: CBB props Dec 12", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-player-props-12-12-2026-ac"}
+          ]
+        }
+      ]
     },
     {
       "id": "baseball",
