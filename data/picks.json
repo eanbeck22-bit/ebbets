@@ -1,55 +1,29 @@
 {
-  "date": "2026-12-15",
-  "updated": "Tuesday, Dec 15, 2026, 10:45 AM PT",
-  "headline": "Short board after a 2-11 Monday, plus a new High Win-Rate tab of big favorites. Everything at 0.25u.",
+  "date": "2026-12-16",
+  "updated": "Wednesday, Dec 16, 2026, 10:15 AM PT",
+  "headline": "13 NBA games and a 44-game college card. High Win-Rate tab went 4-0 on day one. Everything stays at 0.25u.",
   "record": {
-    "label": "Last board (Mon 12/14)",
-    "wins": 2,
-    "losses": 11,
-    "pushes": 0,
-    "pending": 4,
-    "units": -4.05,
-    "note": "Worst night of the season. All three Best Bets lost: Charlotte beat Toronto 110-99, the Lakers beat New Orleans by 8 (one point past +6.5), and McNeese beat Santa Clara 86-84 (each counted twice). Denver, Rockets -4.5, 76ers ML, Wizards +10.5 and Cal Baptist also lost. The only wins were Jaguars -6 (won 27-9) and Nets +8.5 (won outright 108-106). Lawrence, Barnes, Maxey and Diabate couldn't be confirmed. The board is down about 15.4 units since Oct 2."
+    "label": "Last board (Tue 12/15)",
+    "wins": 8,
+    "losses": 3,
+    "pushes": 1,
+    "pending": 1,
+    "units": 0.34,
+    "note": "A winning night, finally. Hits: Nuggets ML (won 120-111), Wembanyama over 30.5 (he scored 39), Incarnate Word-Texas Tech under 139.5 (79-35), and Jackson State +23 (lost by 20). High Win-Rate tab went 4-0: Spurs, Charlotte, Central Arkansas and Texas Tech all won (+0.20u total). Misses: the Spurs won by only 4, one point short of -4.5 (counted twice), and Indiana State lost by 15. Iona lost by exactly 13, a push. Meleek Thomas couldn't be confirmed. The board is down about 15.1 units since Oct 2."
   },
   "notes": [
-    "Honest read: picks that several sources agreed on have lost most nights for two weeks. Nothing here has shown a real edge, so every play today is 0.25u.",
-    "New High Win-Rate tab: big favorites that win most of the time but pay little. Your win-loss record will look better; the units probably won't change much.",
-    "Only two NBA games tonight: Spurs at Cavaliers and Nuggets at Trail Blazers.",
-    "No NFL until Thursday.",
-    "If you're betting real money, tracking these without betting for a while is a perfectly reasonable choice."
+    "No Best Bets today: no game had three or more sources agreeing with none opposed.",
+    "High Win-Rate tab: big favorites to win outright. They win most nights but pay little; one upset erases several wins. It's 4-0, +0.20u so far.",
+    "Every pick is 0.25u until the record shows a real edge.",
+    "No NFL until Thursday Night Football."
   ],
   "sections": [
     {
       "id": "best",
       "label": "Best Bets",
       "icon": "⭐",
-      "slate": "One play where four sources agree with none opposed. Stake cut to 0.25u.",
-      "straight": [
-        {
-          "pick": "San Antonio Spurs -4.5",
-          "market": "Spread",
-          "odds": "-112",
-          "units": 0.25,
-          "confidence": 3,
-          "event": "Spurs at Cavaliers",
-          "time": "5:00 PM PT",
-          "reasoning": "Action Network, BettingPros, Deadspin and Dimers (-5.5) all take San Antonio. Cleveland has lost three straight; Wembanyama is averaging 38.8 points in December. Fox, Keldon Johnson and Kornet are out, and Harper is questionable. Playable to -5.5. Skip at -6. Kalshi: Yes on 'Spurs win by over 4.5', up to about 53¢.",
-          "sources": [
-            {
-              "title": "Action Network: NBA best bets Dec 15",
-              "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-cavaliers-vs-spurs-blazers-vs-nuggets-tuesday-december-15"
-            },
-            {
-              "title": "BettingPros: NBA picks Dec 15",
-              "url": "https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/"
-            },
-            {
-              "title": "Deadspin: NBA best bets Dec 15",
-              "url": "https://deadspin.com/nba-best-bets-tuesday-dec-15th/"
-            }
-          ]
-        }
-      ],
+      "slate": "None today. No game had three or more sources agreeing with none opposed, so there's nothing to put here.",
+      "straight": [],
       "parlay": [],
       "props": []
     },
@@ -57,78 +31,59 @@
       "id": "safe",
       "label": "High Win-Rate",
       "icon": "🛡️",
-      "slate": "Big favorites to win outright. These win far more often than the spread picks, but they pay little, so one loss erases several wins. Odds marked ~ are estimates from the point spread; check your app. Every pick risks 0.25u. Don't parlay them: the fee stacks on every leg.",
+      "slate": "Big favorites to win outright. Odds marked ~ are estimates from the point spread; check your app. Each risks 0.25u. Don't parlay them: the fee stacks on every leg.",
       "straight": [
         {
-          "pick": "San Antonio Spurs moneyline",
+          "pick": "Boston Celtics moneyline",
           "market": "Moneyline",
-          "odds": "~-185",
+          "odds": "~-525",
           "units": 0.25,
           "confidence": 3,
-          "event": "Spurs at Cavaliers",
-          "time": "5:00 PM PT",
-          "reasoning": "Implied win chance about 65%. Risk 0.25u to win about 0.14u. Spurs are 21-5 with the league's best record; Cleveland has lost three straight. Four sources take the Spurs on the spread. Fine up to -220; at -250 or worse, skip. Kalshi: Yes on 'Spurs win', up to about 67¢.",
-          "sources": [
-            {
-              "title": "Deadspin: NBA best bets Dec 15",
-              "url": "https://deadspin.com/nba-best-bets-tuesday-dec-15th/"
-            },
-            {
-              "title": "BettingPros: NBA picks Dec 15",
-              "url": "https://www.bettingpros.com/articles/nba-picks-predictions-tuesday-12-15-2026/"
-            }
-          ]
-        },
-        {
-          "pick": "Charlotte 49ers moneyline",
-          "market": "Moneyline",
-          "odds": "~-900",
-          "units": 0.25,
-          "confidence": 3,
-          "event": "Iona at Charlotte",
+          "event": "Wizards at Celtics",
           "time": "4:00 PM PT",
-          "reasoning": "Charlotte is a 13-point favorite, which usually means about an 88% win chance. Risk 0.25u to win about 0.03u. This can win alongside the Iona +13 extra pick if Charlotte wins by 12 or fewer. Kalshi: Yes on 'Charlotte wins', up to about 89¢.",
+          "reasoning": "About an 84% win chance (Polymarket has Boston at 84¢). Risk 0.25u to win about 0.05u. Boston has won six straight and beat Washington 134-103 on Monday. Kalshi: Yes on 'Celtics win', up to about 86¢.",
           "sources": [
-            {
-              "title": "VSiN: Adam Burke CBB picks Dec 15",
-              "url": "https://vsin.com/college-basketball/college-basketball-picks-for-tuesday-december-15-from-adam-burke/"
-            }
+            {"title": "Action Network: Best NBA bets today", "url": "https://www.actionnetwork.com/news/best-nba-bets-today-nba-picks-today-nba-player-props-wizards-vs-celtics-prediction-lakers-vs-timberwolves-prediction-dec-16"}
           ]
         },
         {
-          "pick": "Central Arkansas moneyline",
+          "pick": "Oklahoma City Thunder moneyline",
           "market": "Moneyline",
-          "odds": "~-850",
+          "odds": "~-1000",
           "units": 0.25,
           "confidence": 3,
-          "event": "East Texas A&M at Central Arkansas",
-          "time": "4:30 PM PT",
-          "reasoning": "A 12.5-point home favorite, usually about an 87% win chance. Risk 0.25u to win about 0.03u. VSiN's Adam Burke takes Central Arkansas -12.5; Sports Gambling Podcast likes East Texas A&M +13.5 to cover, which can still happen with Central Arkansas winning. Kalshi: Yes on 'Central Arkansas wins', up to about 88¢.",
+          "event": "Kings at Thunder",
+          "time": "5:00 PM PT",
+          "reasoning": "OKC is a 14.5-point favorite, usually about a 90% win chance. Risk 0.25u to win about 0.025u. Dimers thinks Sacramento covers +14.5, which can still happen with OKC winning. Kalshi: Yes on 'Thunder win', up to about 91¢.",
           "sources": [
-            {
-              "title": "VSiN: Adam Burke CBB picks Dec 15",
-              "url": "https://vsin.com/college-basketball/college-basketball-picks-for-tuesday-december-15-from-adam-burke/"
-            }
+            {"title": "Dimers: NBA best bets Dec 16", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-16-2026-ac"}
           ]
         },
         {
-          "pick": "Texas Tech to win (Kalshi only)",
+          "pick": "Alabama moneyline",
           "market": "Moneyline",
-          "odds": "Off the board",
+          "odds": "-300",
           "units": 0.25,
           "confidence": 3,
-          "event": "Incarnate Word at Texas Tech",
-          "time": "4:30 PM PT",
-          "reasoning": "Texas Tech is a 34.5-point favorite, so sportsbooks don't even post a moneyline. Incarnate Word is 1-10 and has lost nine straight road games. Close to a 99% win chance, but it pays almost nothing: on Kalshi, Yes on 'Texas Tech wins' at 97¢ returns 3¢ per contract. Only worth it if you want a near-sure win on the sheet.",
+          "event": "Alabama at South Florida",
+          "time": "4:00 PM PT",
+          "reasoning": "About a 75% win chance. Risk 0.25u to win about 0.08u. RotoWire and TheRx both take Alabama -7 to -7.5; Action Network likes USF +7.5 to cover, but not to win. Fine up to -350. Kalshi: Yes on 'Alabama wins', up to about 77¢.",
           "sources": [
-            {
-              "title": "Athlon: Incarnate Word at Texas Tech",
-              "url": "https://athlonsports.com/college-basketball/incarnate-word-cardinals-at-texas-tech-red-raiders-ncaab-prediction-picks-odds-dec15-2026"
-            },
-            {
-              "title": "BetMGM: Incarnate Word vs. Texas Tech",
-              "url": "http://sports.betmgm.com/en/blog/ncaab/incarnate-word-texas-tech-prediction-odds-picks-dec-15-college-basketball-jaa/"
-            }
+            {"title": "TheRx: CBB best bets Dec 16", "url": "https://www.therx.com/college-basketball/college-basketball-best-bets-december-16-2026/57339/"},
+            {"title": "RotoWire: CBB best bets Dec 16", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-wednesday-december-16-151854"}
+          ]
+        },
+        {
+          "pick": "Texas moneyline",
+          "market": "Moneyline",
+          "odds": "~-1100",
+          "units": 0.25,
+          "confidence": 3,
+          "event": "Memphis at Texas",
+          "time": "6:00 PM PT",
+          "reasoning": "Texas is a 14.5-point home favorite, usually about a 91% win chance. Risk 0.25u to win about 0.02u. Action Network and TheRx both take Texas to cover. Kalshi: Yes on 'Texas wins', up to about 92¢.",
+          "sources": [
+            {"title": "Action Network: 4 NCAAB picks Dec 16", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-16"}
           ]
         }
       ],
@@ -139,81 +94,87 @@
       "id": "basketball",
       "label": "NBA",
       "icon": "🏀",
-      "slate": "Two games, both on NBC.",
+      "slate": "13 games. Sources didn't line up behind any one side, so these are all small single- or same-outlet plays.",
       "straight": [
         {
-          "pick": "San Antonio Spurs -4.5",
+          "pick": "Los Angeles Lakers +3.5 (Extra pick)",
           "market": "Spread",
-          "odds": "-112",
+          "odds": "-110",
           "units": 0.25,
-          "confidence": 3,
-          "event": "Spurs at Cavaliers",
-          "time": "5:00 PM PT",
-          "reasoning": "Same as Best Bets: Action Network, BettingPros, Deadspin and Dimers. Playable to -5.5. Kalshi: Yes on 'Spurs win by over 4.5', up to about 53¢.",
+          "confidence": 1,
+          "event": "Lakers at Timberwolves",
+          "time": "6:30 PM PT",
+          "reasoning": "Two Action Network pieces take the Lakers (+2.5 and +3.5); it covers a narrow loss even if Doncic sits again. Same outlet, so it's labeled an extra pick. Playable at +2.5 or higher. Kalshi: No on 'Timberwolves win by over 3.5', up to about 52¢.",
           "sources": [
-            {
-              "title": "Dimers: NBA best bets Dec 15",
-              "url": "https://www.dimers.com/nba/news/nba-best-bets-12-15-2026-ac"
-            }
+            {"title": "Action Network: NBA best bets Dec 16", "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-wizards-pacers-vs-warriors-more-wednesday-december-16"}
           ]
         },
         {
-          "pick": "Denver Nuggets moneyline",
-          "market": "Moneyline",
-          "odds": "-121",
+          "pick": "Milwaukee Bucks +14.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "+104",
           "units": 0.25,
-          "confidence": 2,
-          "event": "Nuggets at Trail Blazers",
-          "time": "8:00 PM PT",
-          "reasoning": "BettingPros (ML), Deadspin (-1.5) and Dimers (ML) take Denver. Portland is without Holiday, Lillard is doubtful and Camara is questionable. Action Network takes Blazers +1.5, so it's 3-1. Playable to -130. Kalshi: Yes on 'Nuggets win', up to about 56¢.",
+          "confidence": 1,
+          "event": "Bucks at Rockets",
+          "time": "5:30 PM PT",
+          "reasoning": "Single source: Dimers' strongest NBA play (56.1%). Playable at +13.5 or higher. Kalshi: No on 'Rockets win by over 14.5', up to about 50¢.",
           "sources": [
-            {
-              "title": "BettingPros: Nuggets vs. Trail Blazers",
-              "url": "https://www.bettingpros.com/articles/best-nuggets-vs-trail-blazers-nba-picks-predictions-tuesday-december-15-2026/"
-            },
-            {
-              "title": "Deadspin: NBA best bets Dec 15",
-              "url": "https://deadspin.com/nba-best-bets-tuesday-dec-15th/"
-            }
+            {"title": "Dimers: NBA best bets Dec 16", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-16-2026-ac"}
+          ]
+        },
+        {
+          "pick": "LA Clippers +3.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Clippers at Hornets",
+          "time": "4:00 PM PT",
+          "reasoning": "Single source: Action Network. Playable at +3 or higher. Kalshi: No on 'Hornets win by over 3.5', up to about 52¢.",
+          "sources": [
+            {"title": "Action Network: NBA best bets Dec 16", "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-celtics-vs-wizards-pacers-vs-warriors-more-wednesday-december-16"}
+          ]
+        },
+        {
+          "pick": "Heat-Grizzlies OVER 230.5 (Extra pick)",
+          "market": "Game total",
+          "odds": "-108",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Heat at Grizzlies",
+          "time": "Wed evening (check your app)",
+          "reasoning": "Single source: BettingPros. Miami plays at the third-fastest pace, and Memphis just gave up 129 to Golden State. Playable to 232.5. Kalshi: Yes on 'Over 230.5 total points', up to about 52¢.",
+          "sources": [
+            {"title": "BettingPros: NBA picks Dec 16", "url": "https://www.bettingpros.com/articles/nba-picks-predictions-wednesday-12-16-2026/"}
           ]
         }
       ],
       "parlay": [],
       "props": [
         {
-          "pick": "Victor Wembanyama OVER 30.5 points",
-          "market": "Player points",
-          "odds": "-110",
+          "pick": "Tyrese Haliburton OVER 22.5 points + assists (Extra pick)",
+          "market": "Player points + assists",
+          "odds": "-104",
           "units": 0.25,
-          "confidence": 2,
-          "event": "Spurs at Cavaliers",
-          "time": "5:00 PM PT",
-          "reasoning": "SportsMole picks him over 30, and BettingPros has him at 35+ (+120), with Fox and Johnson out. Playable to 31.5. Skip at 32.5.",
+          "confidence": 1,
+          "event": "Warriors at Pacers",
+          "time": "4:00 PM PT",
+          "reasoning": "Two Action Network writers both picked it. Same outlet, so it's labeled an extra pick. Playable to 23.5.",
           "sources": [
-            {
-              "title": "SportsMole: NBA picks Dec 15",
-              "url": "https://www.sportsmole.co.uk/basketball/san-antonio-spurs/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--15-december-2026_611220.html"
-            },
-            {
-              "title": "BettingPros: Spurs vs. Cavaliers props",
-              "url": "https://www.bettingpros.com/articles/best-spurs-vs-cavaliers-nba-props-picks-tuesday-december-15-2026/"
-            }
+            {"title": "Action Network: Warriors vs. Pacers", "url": "https://www.actionnetwork.com/nba/golden-state-warriors-vs-indiana-pacers-prediction-pick-nba-odds-for-wednesday-december-16"}
           ]
         },
         {
-          "pick": "Meleek Thomas OVER 9.5 points (Extra pick)",
+          "pick": "Grayson Allen OVER 14.5 points (Extra pick)",
           "market": "Player points",
-          "odds": "+106",
+          "odds": "+150",
           "units": 0.25,
           "confidence": 1,
-          "event": "Spurs at Cavaliers",
-          "time": "5:00 PM PT",
-          "reasoning": "Single source: WagerTalk. He may start and has averaged 15 points on 14 shots in that role. Playable to 10.5.",
+          "event": "Clippers at Hornets",
+          "time": "4:00 PM PT",
+          "reasoning": "Single source: Dimers' best NBA prop of the day (11.6% edge; 40¢ on Kalshi). Playable at +120 or better.",
           "sources": [
-            {
-              "title": "WagerTalk: NBA props Dec 15",
-              "url": "https://wagertalk.com/news/nba/best-nba-player-props-today-picks-predictions-for-december-15"
-            }
+            {"title": "Dimers: NBA props Dec 16", "url": "https://www.dimers.com/nba/news/nba-player-props-12-16-2026-ac"}
           ]
         }
       ]
@@ -222,78 +183,101 @@
       "id": "cbb",
       "label": "College Hoops",
       "icon": "🎓",
-      "slate": "UNC-NC State, Clemson-South Carolina and Pacific-New Mexico State are all split among sources, so they're skipped.",
+      "slate": "44 games. Georgia State-JMU and Ohio-Ball State are split among sources, so both are skipped.",
       "straight": [
         {
-          "pick": "Incarnate Word-Texas Tech UNDER 139.5",
-          "market": "Game total",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Incarnate Word at Texas Tech",
-          "time": "4:30 PM PT",
-          "reasoning": "Action Network and a second handicapper (Under 138.5) both take the Under. Texas Tech games are 1-9 to the Over. Playable down to 137.5. Kalshi: No on 'Over 139.5 total points', up to about 52¢.",
-          "sources": [
-            {
-              "title": "Action Network: 4 NCAAB picks Dec 15",
-              "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-tuesday-december-15"
-            },
-            {
-              "title": "College Basketball Best Bets: Two Unders",
-              "url": "https://khanlist.com/story/college-basketball-best-bets-tuesday-two-unders-to-target-b9caa13b"
-            }
-          ]
-        },
-        {
-          "pick": "Jackson State +23",
+          "pick": "Portland +11.5",
           "market": "Spread",
           "odds": "-110",
           "units": 0.25,
           "confidence": 2,
-          "event": "Jackson State at Tulsa",
+          "event": "Portland at Utah",
+          "time": "Wed evening (check your app)",
+          "reasoning": "Action Network and Sports Gambling Podcast both take Portland, with no source opposed. Utah is 1-4 ATS when laying more than 10. Playable at +10.5 or higher. Kalshi: No on 'Utah wins by over 11.5', up to about 52¢.",
+          "sources": [
+            {"title": "Action Network: 3 market misreads Dec 16", "url": "https://www.actionnetwork.com/ncaab/college-basketball-picks-predictions-3-market-misreads-wednesday-december-16"},
+            {"title": "Sports Gambling Podcast: CBB Dec 16", "url": "https://www.sportsgamblingpodcast.com/2026/12/15/college-basketball-preview-picks-and-best-bets-for-december-16-2/"}
+          ]
+        },
+        {
+          "pick": "Arkansas State -6.5",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "South Alabama at Arkansas State",
           "time": "5:00 PM PT",
-          "reasoning": "VSiN's Adam Burke takes Jackson State +23, and Dimers lists Jackson State-Tulsa among its top plays. Playable at +21.5 or higher. Kalshi: No on 'Tulsa wins by over 22.5', up to about 52¢.",
+          "reasoning": "Dimers' top college play (55%) and VSiN's Adam Burke (-7) both take Arkansas State. Playable to -7. Skip at -8. Kalshi: Yes on 'Arkansas State wins by over 6.5', up to about 52¢.",
           "sources": [
-            {
-              "title": "VSiN: Adam Burke CBB picks Dec 15",
-              "url": "https://vsin.com/college-basketball/college-basketball-picks-for-tuesday-december-15-from-adam-burke/"
-            },
-            {
-              "title": "Dimers: CBB best bets Dec 15",
-              "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-15-2026-ac"
-            }
+            {"title": "Dimers: CBB best bets Dec 16", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-16-2026-ac"},
+            {"title": "VSiN: Adam Burke CBB picks Dec 16", "url": "https://vsin.com/college-basketball/college-basketball-picks-for-wednesday-december-16-from-adam-burke/"}
           ]
         },
         {
-          "pick": "Iona +13 (Extra pick)",
+          "pick": "Alabama -7",
           "market": "Spread",
           "odds": "-110",
           "units": 0.25,
-          "confidence": 1,
-          "event": "Iona at Charlotte",
+          "confidence": 2,
+          "event": "Alabama at South Florida",
           "time": "4:00 PM PT",
-          "reasoning": "Single source: VSiN's Adam Burke. Iona has won three straight, and Charlotte ranks 323rd in forcing turnovers. Playable at +12 or higher. Kalshi: No on 'Charlotte wins by over 12.5', up to about 52¢.",
+          "reasoning": "RotoWire (-7.5) and TheRx (-7) take Alabama's offense against a mediocre USF defense. Action Network takes USF +7.5, so it's 2-1. Playable to -7.5. Skip at -8.5. Kalshi: Yes on 'Alabama wins by over 6.5', up to about 52¢.",
           "sources": [
-            {
-              "title": "VSiN: Adam Burke CBB picks Dec 15",
-              "url": "https://vsin.com/college-basketball/college-basketball-picks-for-tuesday-december-15-from-adam-burke/"
-            }
+            {"title": "RotoWire: CBB best bets Dec 16", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-wednesday-december-16-151854"},
+            {"title": "TheRx: CBB best bets Dec 16", "url": "https://www.therx.com/college-basketball/college-basketball-best-bets-december-16-2026/57339/"}
           ]
         },
         {
-          "pick": "Indiana State +11.5 (Extra pick)",
+          "pick": "Texas -14.5",
           "market": "Spread",
           "odds": "-110",
           "units": 0.25,
-          "confidence": 1,
-          "event": "Indiana State at Illinois-Chicago",
-          "time": "Tue (check your app)",
-          "reasoning": "Single source: Sports Gambling Podcast. UIC is 1-3 ATS as a double-digit favorite. Playable at +10.5 or higher. Kalshi: No on 'UIC wins by over 11.5', up to about 52¢.",
+          "confidence": 2,
+          "event": "Memphis at Texas",
+          "time": "6:00 PM PT",
+          "reasoning": "Action Network (play to -15.5) and TheRx (-15.5) take Texas. Sports Gambling Podcast takes Memphis +15.5, so it's 2-1. Playable to -15.5. Skip at -16. Kalshi: Yes on 'Texas wins by over 14.5', up to about 52¢.",
           "sources": [
-            {
-              "title": "Sports Gambling Podcast: CBB Dec 15",
-              "url": "https://www.sportsgamblingpodcast.com/2026/12/14/college-basketball-preview-picks-and-best-bets-for-december-15-2/"
-            }
+            {"title": "Action Network: 4 NCAAB picks Dec 16", "url": "https://www.actionnetwork.com/ncaab/college-basketball-best-bets-4-ncaab-picks-wednesday-december-16"},
+            {"title": "TheRx: CBB best bets Dec 16", "url": "https://www.therx.com/college-basketball/college-basketball-best-bets-december-16-2026/57339/"}
+          ]
+        },
+        {
+          "pick": "Old Dominion-Marshall OVER 140.5 (Extra pick)",
+          "market": "Game total",
+          "odds": "-105",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Old Dominion at Marshall",
+          "time": "4:00 PM PT",
+          "reasoning": "Single source: Dimers (57.3%). Playable to 141.5. Kalshi: Yes on 'Over 140.5 total points', up to about 52¢.",
+          "sources": [
+            {"title": "Dimers: CBB best bets Dec 16", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-16-2026-ac"}
+          ]
+        },
+        {
+          "pick": "Buffalo +4 (Extra pick)",
+          "market": "Spread",
+          "odds": "-105",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Akron at Buffalo",
+          "time": "Wed (check your app)",
+          "reasoning": "Single source: TheRx, citing Buffalo's unbeaten home record. Playable at +3.5 or higher. Kalshi: No on 'Akron wins by over 3.5', up to about 52¢.",
+          "sources": [
+            {"title": "TheRx: CBB best bets Dec 16", "url": "https://www.therx.com/college-basketball/college-basketball-best-bets-december-16-2026/57339/"}
+          ]
+        },
+        {
+          "pick": "Mercyhurst +15.5 (Extra pick)",
+          "market": "Spread",
+          "odds": "-102",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Mercyhurst at Northwestern",
+          "time": "5:00 PM PT",
+          "reasoning": "Single source: Deadspin. Playable at +14.5 or higher. Kalshi: No on 'Northwestern wins by over 15.5', up to about 52¢.",
+          "sources": [
+            {"title": "Deadspin: CBB best bets Dec 16", "url": "https://deadspin.com/college-basketball-best-bets-wednesday-dec-16th/"}
           ]
         }
       ],
