@@ -1,29 +1,47 @@
 {
-  "date": "2026-12-18",
-  "updated": "Friday, Dec 18, 2026, 11:00 AM PT",
-  "headline": "12 NBA games and a deep Friday college card. Third straight winning night; High Win-Rate tab is 11-1. Everything stays at 0.25u.",
+  "date": "2026-12-24",
+  "updated": "Thursday, Dec 24, 2026, 10:45 AM PT",
+  "headline": "Christmas Eve: Texans at Eagles on Thursday Night Football is the only real slate. One Best Bet (the Under). No NBA tonight. Everything at 0.25u.",
   "record": {
-    "label": "Last board (Thu 12/17)",
-    "wins": 10,
-    "losses": 5,
+    "label": "Last board (Wed 12/23)",
+    "wins": 4,
+    "losses": 3,
     "pushes": 0,
-    "pending": 2,
-    "units": 0.43,
-    "note": "Third winning night in a row. Hits: Mavericks +7.5 (lost 111-108, counted twice), Mavs-76ers under 225.5 (219), Blazers ML (won 108-100), Middle Tennessee +5.5 (won 83-70), Bethune-Cookman +24.5 (lost by 8), UC Davis -5.5 (won by 25). High Win-Rate went 3-1: 49ers, Murray State and Iowa won, but Atlanta came back from 19 down to beat Denver. Misses: the 49ers won 31-21, a half point short of -10.5, and the game went over 50.5 by 1.5; Flagg scored 19 (but had a triple-double); Nebraska won by 58. Houston Christian and Jackson State-Oklahoma couldn't be confirmed. The board is down about 13.9 units since Oct 2."
+    "pending": 3,
+    "units": -0.10,
+    "note": "Close to even. Hits: Spurs ML (won 94-90 at Brooklyn), Mavericks ML (117-111 at Sacramento), Hawks -2.5 (beat Detroit 129-102) and Bucks +9.5 (lost by 8). Misses: Lakers -4.5 (Denver won 132-110), Jazz-Knicks Under 223.5 (241 total) and Doncic over 4.5 threes (made 4 before leaving hurt). Davion Mitchell, Booker and Derrick White couldn't be confirmed. High Win-Rate is 18-5, about -0.48u. The board is down about 15.0 units since Oct 2."
   },
   "notes": [
-    "No Best Bets today: every game with three or more sources on one side had at least one source on the other.",
-    "High Win-Rate tab is 11-1 for +0.23u. The Nuggets loss shows how one upset eats several of these small wins.",
-    "Raptors are without Scottie Barnes (knee). Curry's status for Warriors-Raptors is uncertain, so check before betting that one.",
-    "No NFL tonight. Saturday has Seahawks-Eagles and Bears-Bills."
+    "One Best Bet: the TNF Under. Four sources are on it, none on the Over.",
+    "No High Win-Rate picks today. The only big favorite is Houston, and VSiN is betting the Eagles to win outright.",
+    "Hawaii Bowl (San Diego State vs UNLV) is skipped: sources split 4-3.",
+    "No NBA tonight. Five NBA games and three NFL games tomorrow (Christmas).",
+    "Every pick stays at 0.25u."
   ],
   "sections": [
     {
       "id": "best",
       "label": "Best Bets",
       "icon": "⭐",
-      "slate": "None today. Every game with three or more sources on one side had at least one on the other side.",
-      "straight": [],
+      "slate": "One pick today.",
+      "straight": [
+        {
+          "pick": "Texans-Eagles UNDER 36.5",
+          "market": "Game total",
+          "odds": "-105",
+          "units": 0.25,
+          "confidence": 3,
+          "event": "Texans at Eagles (TNF)",
+          "time": "5:15 PM PT",
+          "reasoning": "Four sources on the Under and none on the Over: Covers (Jason Logan, Under 37), Pickswise (Under 36.5), Doc's Sports (Under 37.5) and Covers' early pick. Philadelphia is down to Tanner McKee at QB (0-3 in his starts) with Hurts on IR, rain is likely, and Stroud has been worse outdoors. The line has dropped from 37.5 to 35.5-36.5 depending on the book, so shop for 36.5. Playable at 36 or higher; skip at 35.5 or lower. Kalshi: No on 'Over 36.5 total points', up to about 53¢.",
+          "sources": [
+            {"title": "Covers: Texans vs Eagles early leans", "url": "https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-early-leans-week-16-2026"},
+            {"title": "Pickswise: Texans vs Eagles picks", "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"},
+            {"title": "Doc's Sports: TNF best bets", "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"},
+            {"title": "Covers: NFL Christmas games early picks", "url": "https://www.covers.com/nfl/christmas-day-predictions-odds-2026"}
+          ]
+        }
+      ],
       "parlay": [],
       "props": []
     },
@@ -31,246 +49,8 @@
       "id": "safe",
       "label": "High Win-Rate",
       "icon": "🛡️",
-      "slate": "Big favorites to win outright. 11-1 so far (+0.23u). Odds marked ~ are estimates from the spread; check your app. Each risks 0.25u. Don't parlay them.",
-      "straight": [
-        {
-          "pick": "San Antonio Spurs moneyline",
-          "market": "Moneyline",
-          "odds": "~-800",
-          "units": 0.25,
-          "confidence": 3,
-          "event": "Bulls at Spurs",
-          "time": "5:00 PM PT",
-          "reasoning": "San Antonio is a 12.5-point favorite, usually about an 88% win chance. Risk 0.25u to win about 0.03u. Covers has the Spurs in its moneyline combo. DraftKings Network likes Bulls +12.5 to cover, which can still happen with the Spurs winning. Kalshi: Yes on 'Spurs win', up to about 89¢.",
-          "sources": [
-            {"title": "Covers: NBA moneyline picks Dec 18", "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-18-2026"}
-          ]
-        },
-        {
-          "pick": "New York Knicks moneyline",
-          "market": "Moneyline",
-          "odds": "-263",
-          "units": 0.25,
-          "confidence": 3,
-          "event": "Knicks at Wizards",
-          "time": "4:00 PM PT",
-          "reasoning": "About a 72% win chance. Risk 0.25u to win about 0.10u. Covers and BettingPros have New York winning. Several sources like Washington +6.5 to keep it close, which isn't the same as winning. Fine up to -300. Kalshi: Yes on 'Knicks win', up to about 74¢.",
-          "sources": [
-            {"title": "SI: Knicks vs. Wizards", "url": "https://www.si.com/betting/knicks-vs-wizards-prediction-odds-and-best-nba-prop-bets-for-friday-dec-18-2026"},
-            {"title": "Covers: NBA moneyline picks Dec 18", "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-18-2026"}
-          ]
-        },
-        {
-          "pick": "Indiana moneyline",
-          "market": "Moneyline",
-          "odds": "-455",
-          "units": 0.25,
-          "confidence": 3,
-          "event": "Missouri at Indiana",
-          "time": "Fri evening (check your app)",
-          "reasoning": "About an 82% win chance. Risk 0.25u to win about 0.055u. TheRx takes Indiana -9; RotoWire likes Missouri +9.5 to cover but not to win. Kalshi: Yes on 'Indiana wins', up to about 83¢.",
-          "sources": [
-            {"title": "TheRx: CBB best bets Dec 18", "url": "https://www.therx.com/college-basketball/college-basketball-best-bets-december-18-2026/57827/"}
-          ]
-        },
-        {
-          "pick": "Florida moneyline",
-          "market": "Moneyline",
-          "odds": "~-650",
-          "units": 0.25,
-          "confidence": 3,
-          "event": "Grand Canyon vs. Florida",
-          "time": "Fri evening (check your app)",
-          "reasoning": "Florida is a 10.5-point favorite, usually about an 85% win chance. Risk 0.25u to win about 0.04u. RotoWire takes Florida -10.5; TheRx likes GCU +10.5 to cover but not to win. Note GCU already beat Memphis this month. Kalshi: Yes on 'Florida wins', up to about 86¢.",
-          "sources": [
-            {"title": "RotoWire: CBB best bets Dec 18", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-friday-december-18-152207"}
-          ]
-        }
-      ],
-      "parlay": [],
-      "props": []
-    },
-    {
-      "id": "basketball",
-      "label": "NBA",
-      "icon": "🏀",
-      "slate": "12 games. Barnes is out for Toronto; Fox and Keldon Johnson are still out for San Antonio.",
-      "straight": [
-        {
-          "pick": "Washington Wizards +6.5",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Knicks at Wizards",
-          "time": "4:00 PM PT",
-          "reasoning": "SI, Action Network, SportsMole (+7.5) and Dimers (its top play of the day) all take Washington. New York is 9-14 ATS as a favorite and 0-6 when laying 6 to 9. BettingPros takes Knicks -6.5, so it's 4-1. Playable at +6 or higher. Skip below +5.5. Kalshi: No on 'Knicks win by over 6.5', up to about 52¢.",
-          "sources": [
-            {"title": "SI: Knicks vs. Wizards", "url": "https://www.si.com/betting/knicks-vs-wizards-prediction-odds-and-best-nba-prop-bets-for-friday-dec-18-2026"},
-            {"title": "Action Network: NBA best bets Dec 18", "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-raptors-vs-warriors-spurs-vs-bulls-more-friday-december-18"},
-            {"title": "Dimers: NBA best bets Dec 18", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-18-2026-ac"}
-          ]
-        },
-        {
-          "pick": "Toronto Raptors moneyline",
-          "market": "Moneyline",
-          "odds": "+100",
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Warriors at Raptors",
-          "time": "4:00 PM PT",
-          "reasoning": "Dimers (57.1%), SportsMole and FantasyAlarm (Raptors -1.5) all take Toronto even without Barnes. Action Network takes the Warriors ML, so it's 3-1. If Curry is confirmed playing, this gets worse; re-check. Playable to -115. Kalshi: Yes on 'Raptors win', up to about 52¢.",
-          "sources": [
-            {"title": "Dimers: NBA best bets Dec 18", "url": "https://www.dimers.com/nba/news/nba-best-bets-12-18-2026-ac"},
-            {"title": "SportsMole: NBA picks Dec 18", "url": "https://www.sportsmole.co.uk/basketball/preview-index/nba-picks-today-best-bets-and-predictions-for-every-game--18-december-2026_611431.html"},
-            {"title": "FantasyAlarm: NBA best bets Dec 18", "url": "https://www.fantasyalarm.com/articles/nba/best-bets/nba-best-bets-today-12-18-picks-predictions-player-props-friday/200160"}
-          ]
-        },
-        {
-          "pick": "Chicago Bulls +12.5 (Extra pick)",
-          "market": "Spread",
-          "odds": "-105",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Bulls at Spurs",
-          "time": "5:00 PM PT",
-          "reasoning": "Single source: DraftKings Network. Chicago has 79% of the spread handle on 11% of bets and is 16-9-1 ATS; San Antonio is 12-16 ATS. Playable at +11.5 or higher. Kalshi: No on 'Spurs win by over 12.5', up to about 52¢.",
-          "sources": [
-            {"title": "DraftKings Network: NBA trends Dec 18", "url": "https://dknetwork.draftkings.com/2026/12/18/nba-public-betting-trends-friday-december-18/"}
-          ]
-        },
-        {
-          "pick": "Memphis Grizzlies +4.5 (Extra pick)",
-          "market": "Spread",
-          "odds": "-112",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Grizzlies game (check your app)",
-          "time": "Fri evening (check your app)",
-          "reasoning": "Single source: DraftKings Network. Memphis holds 81% of the spread handle on 27% of bets and is 19-9 ATS. Playable at +4 or higher.",
-          "sources": [
-            {"title": "DraftKings Network: NBA trends Dec 18", "url": "https://dknetwork.draftkings.com/2026/12/18/nba-public-betting-trends-friday-december-18/"}
-          ]
-        },
-        {
-          "pick": "New Orleans Pelicans moneyline (Extra pick)",
-          "market": "Moneyline",
-          "odds": "check app",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Kings at Pelicans",
-          "time": "Fri evening (check your app)",
-          "reasoning": "Single source: Covers' favorite matchup of the night. New Orleans gets to the rim more than anyone, and that's where Sacramento is weakest. Skip if worse than -200. Kalshi: Yes on 'Pelicans win'.",
-          "sources": [
-            {"title": "Covers: NBA moneyline picks Dec 18", "url": "https://www.covers.com/nba/moneyline-predictions-picks-dec-18-2026"}
-          ]
-        }
-      ],
-      "parlay": [],
-      "props": [
-        {
-          "pick": "Dylan Harper OVER 24.5 points + assists (Extra pick)",
-          "market": "Player points + assists",
-          "odds": "-108",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Bulls at Spurs",
-          "time": "5:00 PM PT",
-          "reasoning": "Single source: Action Network. With Fox and Johnson out, the ball is in Harper's hands. Playable to 25.5.",
-          "sources": [
-            {"title": "Action Network: NBA best bets Dec 18", "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-raptors-vs-warriors-spurs-vs-bulls-more-friday-december-18"}
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cbb",
-      "label": "College Hoops",
-      "icon": "🎓",
-      "slate": "High Point-LSU, Missouri-Indiana, GCU-Florida and William & Mary-Richmond are all split on the spread, so they're skipped (their favorites are on the High Win-Rate tab where it fits).",
-      "straight": [
-        {
-          "pick": "Bradley +3.5",
-          "market": "Spread",
-          "odds": "-120",
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Belmont at Bradley",
-          "time": "5:00 PM PT",
-          "reasoning": "Dimers' top college play (61.2%) and YouWager's projection (Bradley wins 66-65) both favor Bradley. VSiN takes Belmont -2.5, so it's 2-1. Playable at +2.5 or higher. Kalshi: No on 'Belmont wins by over 3.5', up to about 54¢.",
-          "sources": [
-            {"title": "Dimers: CBB best bets Dec 18", "url": "https://www.dimers.com/cbb/news/mens-college-basketball-best-bets-12-18-2026-ac"},
-            {"title": "YouWager: CBB predictions Dec 18", "url": "https://blog.youwager.lv/2026/12/17/college-basketball-predictions-december-18-2026/"}
-          ]
-        },
-        {
-          "pick": "UC Riverside moneyline",
-          "market": "Moneyline",
-          "odds": "-176",
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Utah Tech at UC Riverside",
-          "time": "Fri evening (check your app)",
-          "reasoning": "Dimers (UCR ML and -4.5, 58%) and YouWager (UCR 79-76) both pick UC Riverside to win, with none opposed. Fine up to -190. Kalshi: Yes on 'UC Riverside wins', up to about 64¢.",
-          "sources": [
-            {"title": "Dimers: best bets Dec 18", "url": "https://www.dimers.com/news/best-bets-12-18-2026-ac"},
-            {"title": "YouWager: CBB predictions Dec 18", "url": "https://blog.youwager.lv/2026/12/17/college-basketball-predictions-december-18-2026/"}
-          ]
-        },
-        {
-          "pick": "Davidson moneyline",
-          "market": "Moneyline",
-          "odds": "~-185",
-          "units": 0.25,
-          "confidence": 2,
-          "event": "Drake vs. Davidson",
-          "time": "Fri (check your app)",
-          "reasoning": "Action Network (Polymarket has Davidson at 65%) and two Sports Gambling Podcast hosts lock Davidson. Dimers likes Drake +3.5 to cover, so it's 2-1 on the spread side. Fine up to -200. Kalshi: Yes on 'Davidson wins', up to about 66¢.",
-          "sources": [
-            {"title": "Action Network: 3 CBB picks Dec 18", "url": "https://www.actionnetwork.com/ncaab/college-basketball-picks-parlay-friday-december-18"},
-            {"title": "Sports Gambling Podcast: Ep. 1330", "url": "https://www.sportsgamblingpodcast.com/2026/12/18/college-basketball-picks-for-december-18th-ncaa-basketball-banter-best-bets-ep-1330/"}
-          ]
-        },
-        {
-          "pick": "Southern Illinois -7.5 (Extra pick)",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Northern Iowa at Southern Illinois",
-          "time": "Fri (check your app)",
-          "reasoning": "Single source: Sports Gambling Podcast. Northern Iowa is 0-4 ATS as a dog of 9.5 or less. Playable to -8. Kalshi: Yes on 'Southern Illinois wins by over 7.5', up to about 52¢.",
-          "sources": [
-            {"title": "Sports Gambling Podcast: CBB Dec 18", "url": "https://www.sportsgamblingpodcast.com/2026/12/17/college-basketball-preview-picks-and-best-bets-for-december-18-2/"}
-          ]
-        },
-        {
-          "pick": "Nevada -4.5 (Extra pick)",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "Colorado State vs. Nevada",
-          "time": "Fri (check your app)",
-          "reasoning": "Single source: RotoWire, citing Nevada's much better defense. Playable to -5. Kalshi: Yes on 'Nevada wins by over 4.5', up to about 52¢.",
-          "sources": [
-            {"title": "RotoWire: CBB best bets Dec 18", "url": "https://www.rotowire.com/cbasketball/article/best-college-basketball-bets-today-picks-odds-predictions-for-friday-december-18-152207"}
-          ]
-        },
-        {
-          "pick": "San Jose State +11.5 (Extra pick)",
-          "market": "Spread",
-          "odds": "-110",
-          "units": 0.25,
-          "confidence": 1,
-          "event": "San Jose State at Stanford",
-          "time": "Fri (check your app)",
-          "reasoning": "Single outlet: all three Sports Gambling Podcast hosts took it. Playable at +10.5 or higher. Kalshi: No on 'Stanford wins by over 11.5', up to about 52¢.",
-          "sources": [
-            {"title": "Sports Gambling Podcast: Ep. 1330", "url": "https://www.sportsgamblingpodcast.com/2026/12/18/college-basketball-picks-for-december-18th-ncaa-basketball-banter-best-bets-ep-1330/"}
-          ]
-        }
-      ],
+      "slate": "None today. Houston (about -365) is the only big favorite, but VSiN is betting the Eagles to win outright, so it doesn't pass. 18-5 so far, about -0.48u.",
+      "straight": [],
       "parlay": [],
       "props": []
     },
@@ -278,7 +58,96 @@
       "id": "football",
       "label": "Football",
       "icon": "🏈",
-      "slate": "No NFL tonight. Saturday doubleheader: Seahawks at Eagles and Bears at Bills.",
+      "slate": "Thursday Night Football on Christmas Eve, Texans at Eagles (Prime Video, 5:15 PM PT). The Hawaii Bowl (San Diego State vs UNLV, 4:00 PM PT, ESPN) is skipped because sources split. Christmas Day: Packers-Bears, Bills-Broncos, Rams-Seahawks.",
+      "straight": [
+        {
+          "pick": "Texans-Eagles UNDER 36.5 (Best Bet)",
+          "market": "Game total",
+          "odds": "-105",
+          "units": 0.25,
+          "confidence": 3,
+          "event": "Texans at Eagles (TNF)",
+          "time": "5:15 PM PT",
+          "reasoning": "Same as the Best Bet. Four sources on the Under, none on the Over. Playable at 36 or higher. Kalshi: No on 'Over 36.5 total points', up to about 53¢.",
+          "sources": [
+            {"title": "Pickswise: Texans vs Eagles picks", "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"},
+            {"title": "Doc's Sports: TNF best bets", "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"}
+          ]
+        },
+        {
+          "pick": "Philadelphia Eagles +7",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "Texans at Eagles (TNF)",
+          "time": "5:15 PM PT",
+          "reasoning": "A 4-1 split. SI (+8.5), VSiN (+7.5, plus a small Eagles ML bet), Pickswise (+7) and Doc's Sports (+6.5) take Philadelphia. Covers' Jason Logan leans Houston -6.5 but says to find another way to bet the game. Houston is 3-9 ATS as a favorite. Lines range from +6.5 to +8.5, so take the best number you can find. Playable at +6.5 or higher; skip at +6. Kalshi: No on 'Texans win by over 6.5', up to about 52¢.",
+          "sources": [
+            {"title": "SI: Texans vs. Eagles prediction", "url": "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026"},
+            {"title": "VSiN: Texans vs. Eagles predictions", "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/"},
+            {"title": "Pickswise: Texans vs Eagles picks", "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"},
+            {"title": "Doc's Sports: TNF best bets", "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"}
+          ]
+        }
+      ],
+      "parlay": [],
+      "props": [
+        {
+          "pick": "C.J. Stroud UNDER 225.5 passing yards (Extra pick)",
+          "market": "Player passing yards",
+          "odds": "-112",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Texans at Eagles (TNF)",
+          "time": "5:15 PM PT",
+          "reasoning": "Single source: VSiN (a lean). Rain is likely, and it fits with the Under. Playable down to 220.5.",
+          "sources": [
+            {"title": "VSiN: Texans vs. Eagles predictions", "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/"}
+          ]
+        },
+        {
+          "pick": "DeVonta Smith UNDER 58.5 receiving yards (Extra pick)",
+          "market": "Player receiving yards",
+          "odds": "-113",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Texans at Eagles (TNF)",
+          "time": "5:15 PM PT",
+          "reasoning": "Single source: Doc's Sports' best prop. Backup QB Tanner McKee is starting, and the weather is wet. Playable down to 55.5.",
+          "sources": [
+            {"title": "Doc's Sports: TNF best bets", "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"}
+          ]
+        },
+        {
+          "pick": "Woody Marks OVER 40.5 rushing yards (Extra pick)",
+          "market": "Player rushing yards",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Texans at Eagles (TNF)",
+          "time": "5:15 PM PT",
+          "reasoning": "Single source: Pickswise (written at 35.5; most books now have 40.5). David Montgomery is on IR, so Marks gets the work. Playable up to 40.5; skip at 41.5 or higher.",
+          "sources": [
+            {"title": "Pickswise: Texans vs Eagles picks", "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basketball",
+      "label": "NBA",
+      "icon": "🏀",
+      "slate": "No games on Christmas Eve. Five Christmas Day games tomorrow, starting with Spurs at Knicks at 9:00 AM PT.",
+      "straight": [],
+      "parlay": [],
+      "props": []
+    },
+    {
+      "id": "cbb",
+      "label": "College Hoops",
+      "icon": "🎓",
+      "slate": "Holiday break. No Division I games until after Christmas.",
       "straight": [],
       "parlay": [],
       "props": []
