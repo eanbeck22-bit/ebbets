@@ -1,20 +1,20 @@
 {
   "date": "2026-12-24",
-  "updated": "Thursday, Dec 24, 2026, 10:45 AM PT",
-  "headline": "Christmas Eve: Texans at Eagles on Thursday Night Football is the only real slate. One Best Bet (the Under). No NBA tonight. Everything at 0.25u.",
+  "updated": "Thursday, Dec 24, 2026, 10:50 AM PT",
+  "headline": "Christmas Eve: TNF (Texans at Eagles) plus two college bowl games. One Best Bet (the TNF Under). No NBA tonight. Everything at 0.25u.",
   "record": {
     "label": "Last board (Wed 12/23)",
     "wins": 4,
     "losses": 3,
     "pushes": 0,
     "pending": 3,
-    "units": -0.10,
+    "units": -0.1,
     "note": "Close to even. Hits: Spurs ML (won 94-90 at Brooklyn), Mavericks ML (117-111 at Sacramento), Hawks -2.5 (beat Detroit 129-102) and Bucks +9.5 (lost by 8). Misses: Lakers -4.5 (Denver won 132-110), Jazz-Knicks Under 223.5 (241 total) and Doncic over 4.5 threes (made 4 before leaving hurt). Davion Mitchell, Booker and Derrick White couldn't be confirmed. High Win-Rate is 18-5, about -0.48u. The board is down about 15.0 units since Oct 2."
   },
   "notes": [
     "One Best Bet: the TNF Under. Four sources are on it, none on the Over.",
     "No High Win-Rate picks today. The only big favorite is Houston, and VSiN is betting the Eagles to win outright.",
-    "Hawaii Bowl (San Diego State vs UNLV) is skipped: sources split 4-3.",
+    "College football added: New Mexico Bowl Under 46.5 (confidence 2) and UNLV -2.5 in the Hawaii Bowl (a 5-3 split, lean only).",
     "No NBA tonight. Five NBA games and three NFL games tomorrow (Christmas).",
     "Every pick stays at 0.25u."
   ],
@@ -35,10 +35,22 @@
           "time": "5:15 PM PT",
           "reasoning": "Four sources on the Under and none on the Over: Covers (Jason Logan, Under 37), Pickswise (Under 36.5), Doc's Sports (Under 37.5) and Covers' early pick. Philadelphia is down to Tanner McKee at QB (0-3 in his starts) with Hurts on IR, rain is likely, and Stroud has been worse outdoors. The line has dropped from 37.5 to 35.5-36.5 depending on the book, so shop for 36.5. Playable at 36 or higher; skip at 35.5 or lower. Kalshi: No on 'Over 36.5 total points', up to about 53¢.",
           "sources": [
-            {"title": "Covers: Texans vs Eagles early leans", "url": "https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-early-leans-week-16-2026"},
-            {"title": "Pickswise: Texans vs Eagles picks", "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"},
-            {"title": "Doc's Sports: TNF best bets", "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"},
-            {"title": "Covers: NFL Christmas games early picks", "url": "https://www.covers.com/nfl/christmas-day-predictions-odds-2026"}
+            {
+              "title": "Covers: Texans vs Eagles early leans",
+              "url": "https://www.covers.com/nfl/texans-vs-eagles-prediction-picks-odds-early-leans-week-16-2026"
+            },
+            {
+              "title": "Pickswise: Texans vs Eagles picks",
+              "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
+            },
+            {
+              "title": "Doc's Sports: TNF best bets",
+              "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"
+            },
+            {
+              "title": "Covers: NFL Christmas games early picks",
+              "url": "https://www.covers.com/nfl/christmas-day-predictions-odds-2026"
+            }
           ]
         }
       ],
@@ -58,7 +70,7 @@
       "id": "football",
       "label": "Football",
       "icon": "🏈",
-      "slate": "Thursday Night Football on Christmas Eve, Texans at Eagles (Prime Video, 5:15 PM PT). The Hawaii Bowl (San Diego State vs UNLV, 4:00 PM PT, ESPN) is skipped because sources split. Christmas Day: Packers-Bears, Bills-Broncos, Rams-Seahawks.",
+      "slate": "Thursday Night Football on Christmas Eve: Texans at Eagles (Prime Video, 5:15 PM PT). College football has a Christmas Eve doubleheader on ESPN: the New Mexico Bowl (Wyoming vs Tulane, 11:30 AM PT) and the Hawaii Bowl (San Diego State vs UNLV, 4:00 PM PT). Both bowl sides are split, so those picks are lean-level. Christmas Day NFL: Packers-Bears, Bills-Broncos, Rams-Seahawks.",
       "straight": [
         {
           "pick": "Texans-Eagles UNDER 36.5 (Best Bet)",
@@ -70,8 +82,14 @@
           "time": "5:15 PM PT",
           "reasoning": "Same as the Best Bet. Four sources on the Under, none on the Over. Playable at 36 or higher. Kalshi: No on 'Over 36.5 total points', up to about 53¢.",
           "sources": [
-            {"title": "Pickswise: Texans vs Eagles picks", "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"},
-            {"title": "Doc's Sports: TNF best bets", "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"}
+            {
+              "title": "Pickswise: Texans vs Eagles picks",
+              "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
+            },
+            {
+              "title": "Doc's Sports: TNF best bets",
+              "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"
+            }
           ]
         },
         {
@@ -84,10 +102,74 @@
           "time": "5:15 PM PT",
           "reasoning": "A 4-1 split. SI (+8.5), VSiN (+7.5, plus a small Eagles ML bet), Pickswise (+7) and Doc's Sports (+6.5) take Philadelphia. Covers' Jason Logan leans Houston -6.5 but says to find another way to bet the game. Houston is 3-9 ATS as a favorite. Lines range from +6.5 to +8.5, so take the best number you can find. Playable at +6.5 or higher; skip at +6. Kalshi: No on 'Texans win by over 6.5', up to about 52¢.",
           "sources": [
-            {"title": "SI: Texans vs. Eagles prediction", "url": "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026"},
-            {"title": "VSiN: Texans vs. Eagles predictions", "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/"},
-            {"title": "Pickswise: Texans vs Eagles picks", "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"},
-            {"title": "Doc's Sports: TNF best bets", "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"}
+            {
+              "title": "SI: Texans vs. Eagles prediction",
+              "url": "https://www.si.com/betting/texans-vs-eagles-prediction-odds-spread-injuries-trends-for-christmas-eve-in-nfl-week-16-2026"
+            },
+            {
+              "title": "VSiN: Texans vs. Eagles predictions",
+              "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/"
+            },
+            {
+              "title": "Pickswise: Texans vs Eagles picks",
+              "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
+            },
+            {
+              "title": "Doc's Sports: TNF best bets",
+              "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"
+            }
+          ]
+        },
+        {
+          "pick": "Wyoming-Tulane UNDER 46.5 (College Football)",
+          "market": "Game total",
+          "odds": "-112",
+          "units": 0.25,
+          "confidence": 2,
+          "event": "New Mexico Bowl: Wyoming vs Tulane",
+          "time": "11:30 AM PT",
+          "reasoning": "No source picks the total outright, but three score projections land under it: TheRx (Wyoming 24-20), Oddspedia (24-20) and Statz (19-18). Sources split on the side (VSiN, Predictem and Statz on Tulane; Oddspedia, PickDawgz, TheRx and Cappers on Wyoming), so it's skipped. Wyoming QB Tyler Hughes, the team's leading rusher, returns from injury. Playable at 45.5 or higher; skip at 44.5. Kalshi: No on 'Over 46.5 total points', up to about 53¢.",
+          "sources": [
+            {
+              "title": "TheRx: Wyoming vs Tulane",
+              "url": "https://www.therx.com/college-football/wyoming-tulane-new-mexico-bowl-picks-2026/58090/"
+            },
+            {
+              "title": "Oddspedia: New Mexico Bowl odds",
+              "url": "https://oddspedia.com/insights/college-football/new-mexico-bowl-odds"
+            },
+            {
+              "title": "Statz: Wyoming vs Tulane",
+              "url": "https://statz.ai/college-football/news/wyoming-vs-tulane-prediction-picks-odds-december-24-2026"
+            }
+          ]
+        },
+        {
+          "pick": "UNLV -2.5 (College Football, split lean)",
+          "market": "Spread",
+          "odds": "-110",
+          "units": 0.25,
+          "confidence": 1,
+          "event": "Hawaii Bowl: San Diego State vs UNLV",
+          "time": "4:00 PM PT",
+          "reasoning": "A 5-3 split, so this is a lean rather than a real pick. UNLV: TheRx, Sports Gambling Podcast (all three hosts), Oddspedia, Pickswise and StatsAlt. San Diego State: Predictem, Statz and Cappers Picks. UNLV QB Jackson Arnold is the Mountain West Offensive Player of the Year. Playable to -3. Skip at -3.5. Kalshi: Yes on 'UNLV wins by over 2.5', up to about 52¢.",
+          "sources": [
+            {
+              "title": "TheRx: San Diego State vs UNLV",
+              "url": "https://www.therx.com/college-football/san-diego-state-unlv-hawaii-bowl-picks-2026/58092/"
+            },
+            {
+              "title": "Sports Gambling Podcast: SDSU vs UNLV",
+              "url": "https://www.sportsgamblingpodcast.com/2026/12/22/san-diego-state-vs-unlv-prediction-bowl-games-2026/"
+            },
+            {
+              "title": "Pickswise: SDSU vs UNLV",
+              "url": "https://www.pickswise.com/college-football/games/unlv-san-diego-state-college-football-2026-12-24-1900/picks/"
+            },
+            {
+              "title": "Oddspedia: Hawaii Bowl odds",
+              "url": "https://oddspedia.com/insights/college-football/hawaii-bowl-odds"
+            }
           ]
         }
       ],
@@ -103,7 +185,10 @@
           "time": "5:15 PM PT",
           "reasoning": "Single source: VSiN (a lean). Rain is likely, and it fits with the Under. Playable down to 220.5.",
           "sources": [
-            {"title": "VSiN: Texans vs. Eagles predictions", "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/"}
+            {
+              "title": "VSiN: Texans vs. Eagles predictions",
+              "url": "https://vsin.com/nfl/texans-vs-eagles-predictions-week-16-thursday-night-football-odds-picks-and-player-props/"
+            }
           ]
         },
         {
@@ -116,7 +201,10 @@
           "time": "5:15 PM PT",
           "reasoning": "Single source: Doc's Sports' best prop. Backup QB Tanner McKee is starting, and the weather is wet. Playable down to 55.5.",
           "sources": [
-            {"title": "Doc's Sports: TNF best bets", "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"}
+            {
+              "title": "Doc's Sports: TNF best bets",
+              "url": "https://www.docsports.com/2026/thursday-night-football-picks-houston-texans-philadelphia-eagles-best-bets.html"
+            }
           ]
         },
         {
@@ -129,7 +217,10 @@
           "time": "5:15 PM PT",
           "reasoning": "Single source: Pickswise (written at 35.5; most books now have 40.5). David Montgomery is on IR, so Marks gets the work. Playable up to 40.5; skip at 41.5 or higher.",
           "sources": [
-            {"title": "Pickswise: Texans vs Eagles picks", "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"}
+            {
+              "title": "Pickswise: Texans vs Eagles picks",
+              "url": "https://www.pickswise.com/nfl/games/philadelphia-eagles-houston-texans-nfl-2026-12-24-2015/picks/"
+            }
           ]
         }
       ]
